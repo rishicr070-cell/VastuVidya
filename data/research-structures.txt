@@ -1,0 +1,4 @@
+# New structure | site ID | structure type ID | description
+Harappa Urban Drains|4|13|The Harappa Archaeological Research Project documents a network of urban drains that took wastewater away from the site’s wells and toward the edge of the settlement.
+Kalibangan Brick Drains|5|13|Excavation at Kalibangan identified drains of sun-dried brick and fired brick, including a channel with two surviving sides.
+Rakhigarhi Settlement Drains|6|13|The Archaeological Survey of India identifies drainage works among excavated features of the Early and Mature Harappan settlement at Rakhigarhi.

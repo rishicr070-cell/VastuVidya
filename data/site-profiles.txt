@@ -1,0 +1,77 @@
+# Site ID | publication key | topic | paraphrased source observation
+1|mohenjo|Overview|Mohenjo-daro is an Indus urban site in Sindh. Its raised sector contains major public remains, while the lower town preserves a planned street network and brick-built residential blocks.
+1|mohenjo|Water engineering|The Great Bath and the area's drainage remains show how public water architecture and the disposal of wastewater were built into the settlement.
+2|dhola|Overview|Dholavira is a fortified Harappan city on Khadir Island in the Rann of Kachchh. Its reservoirs were part of the urban fabric, alongside residential areas, workshops and fortifications.
+2|dhola-plan|Water engineering|Separate eastern and southern reservoirs and runoff channels preserved in the site illustrate water storage and diversion at different points within the settlement.
+3|lothal|Overview|Lothal in Gujarat preserves an upper and lower Harappan settlement beside a former channel. India’s UNESCO tentative-list description interprets its large basin as a tidal dockyard.
+3|lothal-study|Water engineering|The basin’s purpose remains debated. A 2024 landscape study found evidence of old river connections that support the dock interpretation and reviewed alternatives, including a storage reservoir.
+4|harappa-excavations|Overview|Excavations at Harappa in Punjab, Pakistan, document brick-built neighbourhoods, wells and drains. The archaeology records domestic water sources as well as drains that served aggregated areas.
+4|harappa-excavations|Water engineering|Excavators reported a well on Mound AB and a drainage system that directed wastewater toward the edge of the settlement, away from sources of well water.
+5|kalibangan|Overview|Kalibangan in Hanumangarh district, Rajasthan, preserves remains of an Early Harappan settlement. Excavation documentation records drains in both sun-dried and fired brick.
+5|kalibangan-drain|Water engineering|The excavation catalogue includes a two-sided brick drain. The preserved channel walls let the investigators identify it as drainage infrastructure.
+6|rakhigarhi|Overview|Rakhigarhi in Haryana is an Indus settlement with excavated housing, craft areas and burial grounds. The Archaeological Survey of India reports occupation spanning the Early and Mature Harappan periods.
+6|rakhigarhi|Water engineering|The Archaeological Survey of India identifies drains among the excavated features of the planned settlement. The cited release gives a general account rather than dimensions for each surviving drain.
+7|rani|Overview|The Patan site centres on Rani-ki-Vav, an eleventh-century stepwell associated with the Saraswati River. Its construction combines a stepped route to the water with carved architectural and sculptural panels.
+7|rani|Water engineering|The design incorporates a stepped corridor, pillared pavilions, a tank and a well shaft. The stairs provide access as the water level changes.
+8|modhera|Overview|The Sun Temple precinct at Modhera in Gujarat combines the Surya Kund stepped reservoir with an assembly hall and shrine hall. The temple complex belongs to the Solanki architectural tradition.
+8|modhera|Water engineering|The rectangular kund is reached by geometric steps, with small shrines incorporated into the stepped composition.
+9|chand|Overview|At Abhaneri in Rajasthan, Chand Baori stands next to the Harshat Mata Temple. The stepwell is a significant example of historic water storage and access in the village.
+9|chand|Water engineering|Repeated flights on three sides descend to the water. The fourth side has a multistoreyed pavilion, combining sheltered gathering space with the hydraulic structure.
+10|hailey|Overview|The Connaught Place entry covers the Hailey Road precinct in central Delhi, where Agrasen ki Baoli survives near Jantar Mantar. The catalogue uses the modern area name to locate the older well.
+10|agrasen|Water engineering|A narrow stepped descent through a masonry enclosure leads to the well. Ministry of Tourism records describe an open-to-sky structure with three visible levels.
+11|hauz-archive|Overview|The Hauz Khas precinct grew around a reservoir built to supply Siri. The historical account records its restoration under Firuz Shah and the construction of a madrasa beside the water.
+11|hauz|Water engineering|The reservoir stored water for the nearby city. Published dates for its original construction differ, so the source records retain their respective attributions.
+12|adalaj|Overview|Adalaj village near Gandhinagar is the setting of the five-storey Adalaj stepwell, also called Rudabai Stepwell, associated with the end of the fifteenth century.
+12|asi-west|Water engineering|The archaeological account compares the layout with the Dada Harir stepwell at Asarwa and records the well and its galleries as distinct parts of the design.
+13|mata|Overview|The Asarwa area of Ahmedabad contains historic vavs, including Mata Bhavani Vav. The municipal heritage record places it within the city’s historic stepwell tradition.
+13|asi-west|Water engineering|The archaeological survey describes and compares the Bai Harir well at Asarwa with the one at Adalaj, providing evidence for related designs across different settlements.
+14|kallanai|Overview|Kallanai is a historic engineered river crossing near Tiruchirappalli. The Grand Anicut diverts Kaveri water into branches serving the lower delta and is traditionally associated with the early Cholas.
+14|cotton|Water engineering|Nineteenth-century records describe interventions involving masonry and sluices and distinguish Cotton’s work from the subsequent 1840s remodelling.
+15|hampi|Overview|Hampi preserves the landscape of the Vijayanagara capital. Its remains include royal, sacred and residential areas, fortified lines and water structures set within the rocky terrain.
+15|hampi|Water engineering|Water features belong to a wider urban landscape rather than a single monument. The catalogue links the royal stepped tank, Queen’s Bath and Basavanna Canal to this site.
+16|madurai|Overview|In eastern Madurai, Mariamman Teppakulam is a large square tank associated with King Thirumalai Nayak. The district administration places it roughly four kilometres east of Meenakshi Temple.
+16|madurai|Water engineering|The tank’s central feature and broad expanse of water provide the setting for Madurai’s float festival. The district account links the annual event with the builder’s birth anniversary.
+17|chola-city|Overview|Gangaikonda Cholapuram in Ariyalur district was a capital established by Rajendra I. The district record identifies the city, its Shiva temple and the Chola Gangam lake as part of the same historical setting.
+17|chola-temples|Heritage designation|The UNESCO property at Gangaikonda Cholapuram covers the Brihadisvara temple complex as part of the Great Living Chola Temples. The nearby lake has a separate catalogue record.
+18|veeranam|Overview|Veeranam, near Kattumannarkoil in Cuddalore district, centres on a historic artificial lake. The district attributes its creation to Rajaditya Chola in the tenth century.
+18|veeranam-wetlands|Water engineering|The wetland inventory records the Vadavaru route from the Kollidam system. The reservoir supports irrigation and forms part of the system supplying water to Chennai.
+19|amer|Overview|Amer near Jaipur is a historic fortified settlement. Panna Meena ka Kund lies below the fort and is recorded in the Rajasthan tourism master plan as a local water-storage stepwell.
+19|amer-lake|Water setting|Maota Lake lies near the south side of Amer town below the fort. Its island garden is a separate water-landscape feature from Panna Meena ka Kund.
+20|bundi-town|Overview|Bundi is a historic Rajasthan town with a group of baoris and kunds. Raniji ki Baori and Dabhai Kund are distinct examples of its water-storage architecture.
+20|bundi-town|Water engineering|Bundi’s stepped works provided access to stored water. The Rajasthan tourism account describes Dabhai Kund as having the form of an inverted pyramid and identifies twin wells at Nagar Sagar.
+21|hadi|Overview|Todaraisingh in Tonk district is the setting of Hadi Rani Kund, a protected historic stepped water structure. The National Monuments Authority describes its location and protected setting.
+21|hadi|Water engineering|The kund is approached through flights of steps built around its water area. Its fabric is evidence of local water management as well as monumental construction.
+22|neemrana|Overview|Neemrana in Rajasthan has a large historic baori near the fort precinct. The tourism account describes a deep stepped structure with multiple levels.
+22|neemrana|Water engineering|The multi-level descent gave access to water below ground. The structure’s deep, enclosed character accounts for the fort-like appearance described in the tourism record.
+23|bhandarej|Overview|Bhandarej is a Rajasthan village near Abhaneri. Rajasthan Tourism lists its baori alongside the Bhadrawati Palace as part of the village’s heritage.
+23|bhandarej|Water engineering|The tourism account describes a descent of around 150 steps at the baori. It does not provide measured plans or a complete construction chronology.
+24|toorji|Overview|Jodhpur’s historic city contains Toorji ka Jhalra, an eighteenth-century stepwell built during the reign of Abhay Singh. It forms part of the water heritage of an arid urban setting.
+24|toorji|Water engineering|The stairs lead down to stored water. The tourism record describes the historic role of the baori in serving the surrounding city.
+25|delhiwalk|Overview|Mehrauli preserves monuments from several periods of Delhi’s history. Its water landscape includes stepwells such as Rajon ki Baoli and Gandhak ki Baoli, alongside historic tanks and water features.
+25|rajon|Water engineering|Rajon ki Baoli is documented as a historic water reservoir and a summer retreat. The stepwell has a masonry descent and sheltered spaces along its sides.
+26|humayun|Overview|The Nizamuddin precinct developed around the shrine of the fourteenth-century Sufi saint Nizamuddin Auliya. It forms part of the wider archaeological setting of Humayun’s Tomb.
+26|nizam|Water engineering|The historic baoli stands by the dargah. Delhi Tourism records a stepped descent and identifies the well as one of Delhi’s older surviving examples.
+27|humayun|Overview|Arab ki Sarai forms part of the Humayun’s Tomb complex. UNESCO describes it as the quarters associated with the craftsmen employed in constructing the tomb.
+27|delhi|Water engineering|The Delhi Tourism inventory records a distinct Arab ki Sarai stepwell in this precinct. It is separate from the water channels that organize the tomb garden.
+28|purana|Overview|Purana Qila is a walled Delhi precinct associated with Humayun and Sher Shah Suri. The old fort includes a baoli among its surviving features.
+28|delhi|Water engineering|Delhi Tourism locates Purana Qila Baoli within the fort on Mathura Road. The structure’s steps provided access to water below ground.
+29|kotla|Overview|Feroz Shah Kotla is the surviving citadel of Firozabad, established by Feroz Shah Tughlaq in Delhi. It includes a congregational mosque, a pillar and a circular baoli.
+29|kotla|Water engineering|The circular baoli is a distinct element of the complex. Its inward-facing masonry encloses the well, unlike the long rectangular plans of several other Delhi examples.
+30|red-fort|Overview|The Red Fort was built as a Mughal palace-fort in Shahjahanabad. Its garden and palace layout used water as an organizing element, including a channel between the private pavilions.
+30|red-fort-asi|Water engineering|The archaeological register explicitly lists a baoli among the fort’s protected elements. Khari Baoli is a separate record in the wider Shahjahanabad area.
+31|champ|Overview|Champaner-Pavagadh in Gujarat preserves an archaeological landscape with hill fortifications, a later capital, sacred sites and water-retaining works.
+31|champ|Water engineering|UNESCO identifies water-retaining installations as a surviving component of the settlement. Their inclusion with the city’s agricultural and defensive features reflects the landscape scale of water provision.
+32|junagadh|Overview|Uparkot is the historic fort precinct of Junagadh. Adi Kadi Vav and Navghan Kuvo are two different water works within the fort, each using a deep descent into rock.
+32|adi|Water engineering|Gujarat Tourism describes Adi Kadi Vav as hewn into hard rock, with a long narrow flight to the well. It identifies Navghan Kuvo as a separate nearby example.
+33|bhoj-ramsar|Overview|Bhopal’s Bhoj Wetland consists of two adjoining artificial reservoirs, the Upper and Lower Lakes. Bhojtal is the older Upper Lake, formed in the eleventh century by damming the Kolans River.
+33|bhoj|Historical context|The Ministry of Tourism attributes the Upper Lake to Raja Bhoj of the Paramara dynasty and identifies Bada Talaab and Bhojtal as names for the same lake.
+33|bhoj-ministry|Conservation|The Ministry of Environment, Forest and Climate Change documents sewage interception, shoreline protection and catchment treatment among the measures funded to conserve the Bhoj Wetland.
+34|gadisar|Overview|Jaisalmer’s Gadsisar Lake sits outside the historic city walls. The Ministry of Tourism describes it as a man-made reservoir that formerly supplied the desert city.
+34|gadisar|Water engineering|The tank is attributed to Maharwal Gadsi Singh around 1400 CE in the tourism account. Its principal historic role was storing water for the settlement.
+35|ramappa|Overview|Palampet in Telangana contains the Kakatiya Rudreshwara Temple and an adjacent historic irrigation landscape. Ramappa Lake, an artificial reservoir, forms part of that wider setting.
+35|ramappa-hia|Water engineering|The heritage impact assessment describes canals carrying water from Ramappa Cheruvu to fields and settlements. The tank and canals are catalogued as related but distinct works.
+36|fateh|Overview|Fatehpur Sikri near Agra preserves the fortified capital established by the Mughal emperor Akbar. Its palaces and religious buildings depended on an engineered water network.
+36|fateh-water|Water engineering|An archaeological account describes water entering Anup Talao from works near Elephant Gate and flowing out through an overflow connection toward the Diwan-i-Khas area.
+22|neemrana-asi|Heritage designation|The Archaeological Survey of India lists the baori and adjacent archaeological remains at Neemrana as a centrally protected monument.
+23|dausa|Site chronology|The Dausa district profile reports that the five-storey Bhandarej Baodi was built in 1732 and records carved animals and birds.
+33|bhoj-inventory|Water supply|The wetland inventory identifies the Upper Lake as one of Bhopal’s principal sources of drinking water. It dates the distinct Lower Lake to 1794 and associates it with Nawab Chhote Khan.

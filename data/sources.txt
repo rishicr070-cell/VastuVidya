@@ -1,0 +1,27 @@
+rani|Rani-ki-Vav at Patan|UNESCO World Heritage Centre|https://whc.unesco.org/en/list/922/
+dhola|Dholavira: A Harappan City|UNESCO World Heritage Centre|https://whc.unesco.org/en/list/1645/
+dhola-plan|Dholavira nomination dossier and water management description|Archaeological Survey of India / UNESCO|https://whc.unesco.org/document/185385#page=6
+dhola-map|Dholavira Site Management Plan, Volume II|Archaeological Survey of India / UNESCO|https://whc.unesco.org/document/184543#page=14
+mohenjo|Archaeological Ruins at Moenjodaro|UNESCO World Heritage Centre|https://whc.unesco.org/en/list/138/
+hampi|Group of Monuments at Hampi|UNESCO World Heritage Centre|https://whc.unesco.org/en/list/241/
+chand|Chand Baori, Abhaneri|Rajasthan Tourism|https://www.tourism.rajasthan.gov.in/content/rajasthan-tourism/en/tourist-destinations/chand-baori.html
+bundi|Raniji ki Baori, Bundi|Rajasthan Tourism|https://www.tourism.rajasthan.gov.in/raniji-ki-baori.html
+bundi-india|Rani Ji Ki Baori|Incredible India, Ministry of Tourism|https://www.incredibleindia.gov.in/en/rajasthan/bundi/rani-ji-ki-baori
+dabhai|Dabhai Kund in Bundi|Incredible India, Ministry of Tourism|https://www.incredibleindia.gov.in/en/rajasthan/bundi/dhabhai-kund
+toorji|Toorji ka Jhalra|Incredible India, Ministry of Tourism|https://www.incredibleindia.gov.in/en/rajasthan/jodhpur/toorji-ka-jhalra
+hadi|Heritage Bye-laws: Hadi Rani Kund|National Monuments Authority|https://www.nma.gov.in/showfile.php?lang=2&level=1&lid=2141&ls_id=1726&nma_type=0#page=9
+neemrana|Neemrana Baori|Incredible India, Ministry of Tourism|https://www.incredibleindia.gov.in/en/rajasthan/alwar/neemrana-baori
+bhandarej|Sunitasthan heritage itinerary|Rajasthan Tourism|https://www.tourism.rajasthan.gov.in/travel-diaries/Sunitasthan.html
+delhi|Baolis and Heritage Water Bodies in Delhi|Delhi Tourism|https://delhitourism.gov.in/delhitourism/pdf/Baolis_%20HeritageWaterBodiesinDelhi.pdf#page=1
+delhijournal|Wetland Mitra Journal: Delhi baolis|Delhi Department of Environment|https://environment.delhi.gov.in/sites/default/files/environment/important-news/wetland_mitra_journal_2022_2.pdf#page=13
+rajon|Rajon ki Baoli|Delhi Tourism|https://delhitourism.gov.in/dt/unexplored_delhi/rajon_ki_baoli.html
+nizam|Hazrat Nizamuddin ki Baoli|Delhi Tourism|https://delhitourism.gov.in/dt/explore_the_city/hazrat_nizamuddin_ki_baoli.html
+kotla|Feroz Shah Kotla Fort|Incredible India, Ministry of Tourism|https://www.incredibleindia.gov.in/en/delhi/delhi/feroz-shah-kotla-fort
+delhiwalk|Delhi Heritage Walk|Delhi Tourism|https://delhitourism.gov.in/heritage_Walk/karavan.html
+agrasen|Agrasen Ki Baoli|Incredible India, Ministry of Tourism|https://www.incredibleindia.gov.in/en/delhi/delhi/agrasen-ki-baoli
+adalaj|Adalaj Stepwell|Incredible India, Ministry of Tourism|https://www.incredibleindia.gov.in/en/gujarat/gandhinagar/adalaj-stepwell
+asi-west|Archaeological Survey of Western India: The Adalaj Wav|Archaeological Survey of India / IGNCA|https://ignca.gov.in/Asi_data/21625.pdf#page=35
+mata|Mata Bhavani Vav|Ahmedabad Municipal Corporation|https://heritage.ahmedabadcity.gov.in/details/103/heritage_site/en
+champ|Champaner-Pavagadh Archaeological Park|UNESCO World Heritage Centre|https://whc.unesco.org/en/list/1101/
+pib|Stepwells of India: Jal Mandir|Press Information Bureau, Government of India|https://static.pib.gov.in/WriteReadData/specificdocs/documents/2022/jun/doc202262267001.pdf
+

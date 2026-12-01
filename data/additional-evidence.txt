@@ -1,0 +1,13 @@
+5|ranigt|Patron|The Gujarat Tourism brochure credits the commission to Rani Udayamati.
+11|kallanai|Identity|Kallanai is the Tamil name of the Grand Anicut.
+11|kallanai|Attribution|The educational survey associates it with the Chola king Karikala.
+11|kallanai|River|The work crosses the Kaveri and diverts water into several streams.
+11|kallanai|Purpose|The diversion supports agricultural irrigation in the delta.
+11|kallanai-pib|Historical context|The government account places the monument within a longer South Indian tradition of irrigation works.
+17|hauz|Patron|Delhi Tourism attributes the original reservoir to Alauddin Khalji.
+17|hauz|Purpose|The reservoir supplied nearby Siri Fort.
+17|hauz|Date discrepancy|The heritage page gives 1284 while the supplied workbook records 1295; the atlas treats the date as uncertain.
+19|cotton|Chronology|The archive account places Cotton’s work in 1836–38.
+19|cotton|Engineering|The account describes a masonry bar and sluices.
+19|cotton|Context|Sediment near the head of the channel had affected the amount of flow drawn into the Cauvery branch.
+

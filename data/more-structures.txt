@@ -1,0 +1,25 @@
+@Ramappa Lake|Palampet|Telangana|4||ramappa
+ramappa|Fabric|The reservoir is an artificial water body built by the Kakatiyas.
+ramappa|Setting|The lake is close to the Rudreshwara temple in a landscape of forest and agricultural land.
+ramappa-hia|Distribution|The lake fed canals which supplied fields in the surrounding region.
+ramappa-decision|Conservation|The World Heritage Committee called for consideration of the lake and canals as part of the wider heritage context.
+@Ramappa Irrigation Canals|Palampet|Telangana|8||ramappa-hia
+ramappa-hia|Function|The canals carried water from the reservoir to fields and settlements.
+ramappa-decision|Heritage context|The canals are part of the historical irrigation system discussed by the World Heritage Committee.
+@Great Step-well, Fatehpur Sikri|Fatehpur Sikri|Uttar Pradesh|2||fateh-wells
+fateh-wells|Identity|The archaeological archive identifies a Great Step-well at Fatehpur Sikri.
+fateh|Context|The stepwell lies within the monumental landscape of Akbar’s former Mughal capital.
+@Anup Talao|Fatehpur Sikri|Uttar Pradesh|6||fateh-water
+fateh-water|Feed|The palace tank was fed from the waterworks near the Elephant Gate.
+fateh-water|Overflow|An overflow channel connected it with a tank behind the Diwan-i-Khas.
+@Jami Masjid Underground Reservoir|Fatehpur Sikri|Uttar Pradesh|14||fateh-birka
+fateh-birka|Identity|The account identifies an underground reservoir, referred to as a birka, associated with the Jami Masjid.
+@Khari Baoli|Red Fort|Delhi|2||khari
+khari|Chronology|The government history places the stepwell in the time of Shah Jahan.
+khari|Name|The name combines a word for salty with the term for a stepwell.
+khari|Use|The historical account records use for bathing and animals.
+6|modhera|Alternate name|The stepped reservoir is also known as Ramakund.
+6|modhera|Geometry|The tank has a rectangular plan with geometric steps.
+6|modhera|Shrines|The tourism account records 108 small shrines in the stepped tank.
+6|modhera-ign|Iconography|The shrines include imagery associated with several Hindu deities.
+

@@ -1,0 +1,5076 @@
+{
+  "civilization_period": [
+    {
+      "period_id": 1,
+      "period_name": "Early Harappan",
+      "start_year": -3300,
+      "end_year": -2600,
+      "description": "Formative farming and early urban settlements in Indus-Ghaggar plains"
+    },
+    {
+      "period_id": 2,
+      "period_name": "Mature Harappan",
+      "start_year": -2600,
+      "end_year": -1900,
+      "description": "Planned cities with grid streets, drains and water storage"
+    },
+    {
+      "period_id": 3,
+      "period_name": "Late Harappan",
+      "start_year": -1900,
+      "end_year": -1300,
+      "description": "Decline of cities, shift of settlements eastward"
+    },
+    {
+      "period_id": 4,
+      "period_name": "Vedic",
+      "start_year": -1500,
+      "end_year": -600,
+      "description": "Early agrarian and pastoral society in northern India"
+    },
+    {
+      "period_id": 5,
+      "period_name": "Mahajanapada",
+      "start_year": -600,
+      "end_year": -321,
+      "description": "Rise of walled cities and kingdoms"
+    },
+    {
+      "period_id": 6,
+      "period_name": "Maurya",
+      "start_year": -321,
+      "end_year": -185,
+      "description": "Imperial state with irrigation works and city administration"
+    },
+    {
+      "period_id": 7,
+      "period_name": "Sangam Age",
+      "start_year": -300,
+      "end_year": 300,
+      "description": "Early Tamil kingdoms including early Cholas"
+    },
+    {
+      "period_id": 8,
+      "period_name": "Gupta",
+      "start_year": 320,
+      "end_year": 550,
+      "description": "Classical age of Indian art, science and architecture"
+    },
+    {
+      "period_id": 9,
+      "period_name": "Gurjara-Pratihara",
+      "start_year": 750,
+      "end_year": 1036,
+      "description": "Rule over north and west India; early stepwell building"
+    },
+    {
+      "period_id": 10,
+      "period_name": "Imperial Chola",
+      "start_year": 848,
+      "end_year": 1279,
+      "description": "Large tank and irrigation systems in Tamil Nadu"
+    },
+    {
+      "period_id": 11,
+      "period_name": "Solanki",
+      "start_year": 942,
+      "end_year": 1244,
+      "description": "Golden age of stepwell and kund architecture in Gujarat"
+    },
+    {
+      "period_id": 12,
+      "period_name": "Delhi Sultanate",
+      "start_year": 1206,
+      "end_year": 1526,
+      "description": "Reservoirs and baolis in and around Delhi"
+    },
+    {
+      "period_id": 13,
+      "period_name": "Gujarat Sultanate",
+      "start_year": 1407,
+      "end_year": 1573,
+      "description": "Indo-Islamic stepwells in Gujarat"
+    },
+    {
+      "period_id": 14,
+      "period_name": "Vijayanagara",
+      "start_year": 1336,
+      "end_year": 1646,
+      "description": "Canals, tanks and aqueducts of the Tungabhadra basin"
+    },
+    {
+      "period_id": 15,
+      "period_name": "Nayak",
+      "start_year": 1529,
+      "end_year": 1736,
+      "description": "Temple tanks and town planning around Madurai"
+    },
+    {
+      "period_id": 16,
+      "period_name": "Mughal",
+      "start_year": 1526,
+      "end_year": 1857,
+      "description": "Gardens, canals and water works in north India"
+    },
+    {
+      "period_id": 17,
+      "period_name": "Colonial",
+      "start_year": 1757,
+      "end_year": 1947,
+      "description": "Restoration and expansion of older irrigation works"
+    },
+    {
+      "period_id": 18,
+      "period_name": "Early Medieval Deccan",
+      "start_year": 550,
+      "end_year": 1300,
+      "description": "Rashtrakuta, Hoysala and Kakatiya kingdoms"
+    }
+  ],
+  "region": [
+    {
+      "region_id": 1,
+      "region_name": "Lower Indus Plain",
+      "state_country": "Sindh, Pakistan",
+      "climate_zone": "Arid"
+    },
+    {
+      "region_id": 2,
+      "region_name": "Rann of Kutch",
+      "state_country": "Gujarat",
+      "climate_zone": "Arid"
+    },
+    {
+      "region_id": 3,
+      "region_name": "North Gujarat Plains",
+      "state_country": "Gujarat",
+      "climate_zone": "Semi-arid"
+    },
+    {
+      "region_id": 4,
+      "region_name": "Gulf of Khambhat Coast",
+      "state_country": "Gujarat",
+      "climate_zone": "Semi-arid coastal"
+    },
+    {
+      "region_id": 5,
+      "region_name": "Sabarmati Basin",
+      "state_country": "Gujarat",
+      "climate_zone": "Semi-arid"
+    },
+    {
+      "region_id": 6,
+      "region_name": "Eastern Rajasthan",
+      "state_country": "Rajasthan",
+      "climate_zone": "Semi-arid"
+    },
+    {
+      "region_id": 7,
+      "region_name": "Delhi Ridge and Yamuna Plain",
+      "state_country": "Delhi",
+      "climate_zone": "Semi-arid subtropical"
+    },
+    {
+      "region_id": 8,
+      "region_name": "Cauvery Delta",
+      "state_country": "Tamil Nadu",
+      "climate_zone": "Tropical wet and dry"
+    },
+    {
+      "region_id": 9,
+      "region_name": "Vaigai Basin",
+      "state_country": "Tamil Nadu",
+      "climate_zone": "Tropical semi-arid"
+    },
+    {
+      "region_id": 10,
+      "region_name": "Tungabhadra Basin",
+      "state_country": "Karnataka",
+      "climate_zone": "Tropical semi-arid"
+    },
+    {
+      "region_id": 11,
+      "region_name": "Upper Indus Plain",
+      "state_country": "Punjab, Pakistan",
+      "climate_zone": "Semi-arid"
+    },
+    {
+      "region_id": 12,
+      "region_name": "Ghaggar-Hakra Plain",
+      "state_country": "Rajasthan",
+      "climate_zone": "Arid"
+    },
+    {
+      "region_id": 13,
+      "region_name": "Ghaggar Plain",
+      "state_country": "Haryana",
+      "climate_zone": "Semi-arid"
+    },
+    {
+      "region_id": 14,
+      "region_name": "Coastal Cuddalore",
+      "state_country": "Tamil Nadu",
+      "climate_zone": "Tropical coastal"
+    },
+    {
+      "region_id": 15,
+      "region_name": "Inland Ariyalur",
+      "state_country": "Tamil Nadu",
+      "climate_zone": "Tropical semi-arid"
+    },
+    {
+      "region_id": 16,
+      "region_name": "Rajasthan heritage towns",
+      "state_country": "Rajasthan",
+      "climate_zone": "Not catalogued"
+    },
+    {
+      "region_id": 17,
+      "region_name": "Delhi heritage precincts",
+      "state_country": "Delhi",
+      "climate_zone": "Not catalogued"
+    },
+    {
+      "region_id": 18,
+      "region_name": "Gujarat heritage towns",
+      "state_country": "Gujarat",
+      "climate_zone": "Not catalogued"
+    },
+    {
+      "region_id": 19,
+      "region_name": "Central Indian plateau",
+      "state_country": "Madhya Pradesh",
+      "climate_zone": "Not catalogued"
+    },
+    {
+      "region_id": 20,
+      "region_name": "Telangana heritage landscape",
+      "state_country": "Telangana",
+      "climate_zone": "Not catalogued"
+    },
+    {
+      "region_id": 21,
+      "region_name": "Agra heritage landscape",
+      "state_country": "Uttar Pradesh",
+      "climate_zone": "Not catalogued"
+    }
+  ],
+  "dynasty": [
+    {
+      "dynasty_id": 1,
+      "dynasty_name": "Solanki (Chaulukya)",
+      "period_id": 11,
+      "capital": "Anhilwara (Patan)"
+    },
+    {
+      "dynasty_id": 2,
+      "dynasty_name": "Vaghela",
+      "period_id": 11,
+      "capital": "Dholka"
+    },
+    {
+      "dynasty_id": 3,
+      "dynasty_name": "Nikumbha",
+      "period_id": 9,
+      "capital": "Abhaneri region"
+    },
+    {
+      "dynasty_id": 4,
+      "dynasty_name": "Early Chola",
+      "period_id": 7,
+      "capital": "Uraiyur"
+    },
+    {
+      "dynasty_id": 5,
+      "dynasty_name": "Imperial Chola",
+      "period_id": 10,
+      "capital": "Thanjavur / Gangaikonda Cholapuram"
+    },
+    {
+      "dynasty_id": 6,
+      "dynasty_name": "Tuluva (Vijayanagara)",
+      "period_id": 14,
+      "capital": "Vijayanagara (Hampi)"
+    },
+    {
+      "dynasty_id": 7,
+      "dynasty_name": "Madurai Nayak",
+      "period_id": 15,
+      "capital": "Madurai"
+    },
+    {
+      "dynasty_id": 8,
+      "dynasty_name": "Khalji",
+      "period_id": 12,
+      "capital": "Delhi"
+    },
+    {
+      "dynasty_id": 9,
+      "dynasty_name": "Tughlaq",
+      "period_id": 12,
+      "capital": "Delhi"
+    },
+    {
+      "dynasty_id": 10,
+      "dynasty_name": "Gujarat Sultanate",
+      "period_id": 13,
+      "capital": "Ahmedabad"
+    },
+    {
+      "dynasty_id": 11,
+      "dynasty_name": "Maurya",
+      "period_id": 6,
+      "capital": "Pataliputra"
+    },
+    {
+      "dynasty_id": 12,
+      "dynasty_name": "Gupta",
+      "period_id": 8,
+      "capital": "Pataliputra"
+    },
+    {
+      "dynasty_id": 13,
+      "dynasty_name": "Hoysala",
+      "period_id": 18,
+      "capital": "Halebidu"
+    },
+    {
+      "dynasty_id": 14,
+      "dynasty_name": "Rashtrakuta",
+      "period_id": 18,
+      "capital": "Manyakheta"
+    },
+    {
+      "dynasty_id": 15,
+      "dynasty_name": "Kakatiya",
+      "period_id": 18,
+      "capital": "Warangal"
+    },
+    {
+      "dynasty_id": 16,
+      "dynasty_name": "East India Company",
+      "period_id": 17,
+      "capital": "Calcutta"
+    }
+  ],
+  "ruler_builder": [
+    {
+      "builder_id": 1,
+      "builder_name": "Harappan civic authority",
+      "dynasty_id": null,
+      "role": "Collective urban administration"
+    },
+    {
+      "builder_id": 2,
+      "builder_name": "Queen Udayamati",
+      "dynasty_id": 1,
+      "role": "Queen / patron"
+    },
+    {
+      "builder_id": 3,
+      "builder_name": "Bhimdev I",
+      "dynasty_id": 1,
+      "role": "King"
+    },
+    {
+      "builder_id": 4,
+      "builder_name": "Raja Chanda",
+      "dynasty_id": 3,
+      "role": "King"
+    },
+    {
+      "builder_id": 5,
+      "builder_name": "Karikala Chola",
+      "dynasty_id": 4,
+      "role": "King"
+    },
+    {
+      "builder_id": 6,
+      "builder_name": "Rajaditya Chola",
+      "dynasty_id": 5,
+      "role": "Prince / commander"
+    },
+    {
+      "builder_id": 7,
+      "builder_name": "Rajendra Chola I",
+      "dynasty_id": 5,
+      "role": "Emperor"
+    },
+    {
+      "builder_id": 8,
+      "builder_name": "Thirumalai Nayak",
+      "dynasty_id": 7,
+      "role": "King"
+    },
+    {
+      "builder_id": 9,
+      "builder_name": "Alauddin Khalji",
+      "dynasty_id": 8,
+      "role": "Sultan"
+    },
+    {
+      "builder_id": 10,
+      "builder_name": "Firoz Shah Tughlaq",
+      "dynasty_id": 9,
+      "role": "Sultan"
+    },
+    {
+      "builder_id": 11,
+      "builder_name": "Rana Veer Singh",
+      "dynasty_id": 2,
+      "role": "Local chieftain"
+    },
+    {
+      "builder_id": 12,
+      "builder_name": "Dhai Harir",
+      "dynasty_id": 10,
+      "role": "Court official / patron"
+    },
+    {
+      "builder_id": 13,
+      "builder_name": "Mahmud Begada",
+      "dynasty_id": 10,
+      "role": "Sultan"
+    },
+    {
+      "builder_id": 14,
+      "builder_name": "Maharaja Agrasen (traditional attribution)",
+      "dynasty_id": null,
+      "role": "Legendary king"
+    },
+    {
+      "builder_id": 15,
+      "builder_name": "Arthur Cotton",
+      "dynasty_id": 16,
+      "role": "British engineer"
+    },
+    {
+      "builder_id": 16,
+      "builder_name": "Krishnadevaraya",
+      "dynasty_id": 6,
+      "role": "Emperor"
+    }
+  ],
+  "site": [
+    {
+      "site_id": 1,
+      "site_name": "Mohenjo-daro",
+      "period_id": 2,
+      "region_id": 1,
+      "site_type": "Planned city",
+      "latitude": 27.3243,
+      "longitude": 68.136
+    },
+    {
+      "site_id": 2,
+      "site_name": "Dholavira",
+      "period_id": 2,
+      "region_id": 2,
+      "site_type": "Planned city",
+      "latitude": 23.8867,
+      "longitude": 70.2136
+    },
+    {
+      "site_id": 3,
+      "site_name": "Lothal",
+      "period_id": 2,
+      "region_id": 4,
+      "site_type": "Port town",
+      "latitude": 22.5214,
+      "longitude": 72.2492
+    },
+    {
+      "site_id": 4,
+      "site_name": "Harappa",
+      "period_id": 2,
+      "region_id": 11,
+      "site_type": "Planned city",
+      "latitude": 30.6307,
+      "longitude": 72.8638
+    },
+    {
+      "site_id": 5,
+      "site_name": "Kalibangan",
+      "period_id": 1,
+      "region_id": 12,
+      "site_type": "Fortified town",
+      "latitude": 29.4747,
+      "longitude": 74.1306
+    },
+    {
+      "site_id": 6,
+      "site_name": "Rakhigarhi",
+      "period_id": 2,
+      "region_id": 13,
+      "site_type": "Planned city",
+      "latitude": 29.2911,
+      "longitude": 76.1146
+    },
+    {
+      "site_id": 7,
+      "site_name": "Patan (Anhilwara)",
+      "period_id": 11,
+      "region_id": 3,
+      "site_type": "Capital city",
+      "latitude": 23.8493,
+      "longitude": 72.1266
+    },
+    {
+      "site_id": 8,
+      "site_name": "Modhera",
+      "period_id": 11,
+      "region_id": 3,
+      "site_type": "Temple town",
+      "latitude": 23.5835,
+      "longitude": 72.1331
+    },
+    {
+      "site_id": 9,
+      "site_name": "Abhaneri",
+      "period_id": 9,
+      "region_id": 6,
+      "site_type": "Village settlement",
+      "latitude": 27.007,
+      "longitude": 76.607
+    },
+    {
+      "site_id": 10,
+      "site_name": "Delhi (Connaught Place)",
+      "period_id": 12,
+      "region_id": 7,
+      "site_type": "City",
+      "latitude": 28.6257,
+      "longitude": 77.2251
+    },
+    {
+      "site_id": 11,
+      "site_name": "Hauz Khas",
+      "period_id": 12,
+      "region_id": 7,
+      "site_type": "City precinct",
+      "latitude": 28.5494,
+      "longitude": 77.2001
+    },
+    {
+      "site_id": 12,
+      "site_name": "Adalaj",
+      "period_id": 13,
+      "region_id": 5,
+      "site_type": "Village settlement",
+      "latitude": 23.1668,
+      "longitude": 72.5805
+    },
+    {
+      "site_id": 13,
+      "site_name": "Ahmedabad (Asarwa)",
+      "period_id": 13,
+      "region_id": 5,
+      "site_type": "City",
+      "latitude": 23.0225,
+      "longitude": 72.5714
+    },
+    {
+      "site_id": 14,
+      "site_name": "Kallanai (Tiruchirappalli)",
+      "period_id": 7,
+      "region_id": 8,
+      "site_type": "Engineering site",
+      "latitude": 10.8264,
+      "longitude": 78.82
+    },
+    {
+      "site_id": 15,
+      "site_name": "Hampi",
+      "period_id": 14,
+      "region_id": 10,
+      "site_type": "Capital city",
+      "latitude": 15.335,
+      "longitude": 76.46
+    },
+    {
+      "site_id": 16,
+      "site_name": "Madurai",
+      "period_id": 15,
+      "region_id": 9,
+      "site_type": "Temple city",
+      "latitude": 9.9252,
+      "longitude": 78.1198
+    },
+    {
+      "site_id": 17,
+      "site_name": "Gangaikonda Cholapuram",
+      "period_id": 10,
+      "region_id": 15,
+      "site_type": "Capital city",
+      "latitude": 11.206,
+      "longitude": 79.449
+    },
+    {
+      "site_id": 18,
+      "site_name": "Veeranam",
+      "period_id": 10,
+      "region_id": 14,
+      "site_type": "Village settlement",
+      "latitude": 11.33,
+      "longitude": 79.53
+    },
+    {
+      "site_id": 19,
+      "site_name": "Amer",
+      "period_id": null,
+      "region_id": 16,
+      "site_type": "Heritage precinct",
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "site_id": 20,
+      "site_name": "Bundi",
+      "period_id": null,
+      "region_id": 16,
+      "site_type": "Heritage precinct",
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "site_id": 21,
+      "site_name": "Todaraisingh",
+      "period_id": null,
+      "region_id": 16,
+      "site_type": "Heritage precinct",
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "site_id": 22,
+      "site_name": "Neemrana",
+      "period_id": null,
+      "region_id": 16,
+      "site_type": "Heritage precinct",
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "site_id": 23,
+      "site_name": "Bhandarej",
+      "period_id": null,
+      "region_id": 16,
+      "site_type": "Heritage precinct",
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "site_id": 24,
+      "site_name": "Jodhpur",
+      "period_id": null,
+      "region_id": 16,
+      "site_type": "Heritage precinct",
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "site_id": 25,
+      "site_name": "Mehrauli",
+      "period_id": null,
+      "region_id": 17,
+      "site_type": "Heritage precinct",
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "site_id": 26,
+      "site_name": "Nizamuddin",
+      "period_id": null,
+      "region_id": 17,
+      "site_type": "Heritage precinct",
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "site_id": 27,
+      "site_name": "Arab ki Sarai",
+      "period_id": null,
+      "region_id": 17,
+      "site_type": "Heritage precinct",
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "site_id": 28,
+      "site_name": "Purana Qila",
+      "period_id": null,
+      "region_id": 17,
+      "site_type": "Heritage precinct",
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "site_id": 29,
+      "site_name": "Feroz Shah Kotla",
+      "period_id": null,
+      "region_id": 17,
+      "site_type": "Heritage precinct",
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "site_id": 30,
+      "site_name": "Red Fort",
+      "period_id": null,
+      "region_id": 17,
+      "site_type": "Heritage precinct",
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "site_id": 31,
+      "site_name": "Champaner-Pavagadh",
+      "period_id": null,
+      "region_id": 18,
+      "site_type": "Heritage precinct",
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "site_id": 32,
+      "site_name": "Uparkot, Junagadh",
+      "period_id": null,
+      "region_id": 18,
+      "site_type": "Heritage precinct",
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "site_id": 33,
+      "site_name": "Bhopal",
+      "period_id": null,
+      "region_id": 19,
+      "site_type": "Heritage precinct",
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "site_id": 34,
+      "site_name": "Jaisalmer",
+      "period_id": null,
+      "region_id": 16,
+      "site_type": "Heritage precinct",
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "site_id": 35,
+      "site_name": "Palampet",
+      "period_id": null,
+      "region_id": 20,
+      "site_type": "Heritage precinct",
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "site_id": 36,
+      "site_name": "Fatehpur Sikri",
+      "period_id": null,
+      "region_id": 21,
+      "site_type": "Heritage precinct",
+      "latitude": null,
+      "longitude": null
+    }
+  ],
+  "town_plan": [
+    {
+      "plan_id": 1,
+      "site_id": 1,
+      "layout_type": "Rectilinear grid",
+      "orientation": "North-South / East-West streets",
+      "has_citadel": true,
+      "description": "Raised citadel and lower town with covered drains"
+    },
+    {
+      "plan_id": 2,
+      "site_id": 2,
+      "layout_type": "Three-part city",
+      "orientation": "Rectangular, aligned to cardinal directions",
+      "has_citadel": true,
+      "description": "Citadel, middle town and lower town with reservoirs"
+    },
+    {
+      "plan_id": 3,
+      "site_id": 3,
+      "layout_type": "Grid with dockyard",
+      "orientation": "Aligned to cardinal directions",
+      "has_citadel": true,
+      "description": "Acropolis, lower town and tidal basin"
+    },
+    {
+      "plan_id": 4,
+      "site_id": 4,
+      "layout_type": "Grid with mounds",
+      "orientation": "Aligned to cardinal directions",
+      "has_citadel": true,
+      "description": "Citadel mound and lower town with street drains"
+    },
+    {
+      "plan_id": 5,
+      "site_id": 5,
+      "layout_type": "Citadel and lower town",
+      "orientation": "Rectangular, cardinal alignment",
+      "has_citadel": true,
+      "description": "Two walled parts with regular streets"
+    },
+    {
+      "plan_id": 6,
+      "site_id": 6,
+      "layout_type": "Planned grid",
+      "orientation": "Aligned to cardinal directions",
+      "has_citadel": true,
+      "description": "Large mound complex with lanes and drains"
+    },
+    {
+      "plan_id": 7,
+      "site_id": 7,
+      "layout_type": "Fortified city",
+      "orientation": "Irregular fortified enclosure",
+      "has_citadel": true,
+      "description": "Medieval capital with large tanks"
+    },
+    {
+      "plan_id": 8,
+      "site_id": 8,
+      "layout_type": "Temple complex layout",
+      "orientation": "East facing",
+      "has_citadel": false,
+      "description": "Sun temple with kund aligned on the temple axis"
+    },
+    {
+      "plan_id": 9,
+      "site_id": 9,
+      "layout_type": "Temple-stepwell complex",
+      "orientation": "East-West",
+      "has_citadel": false,
+      "description": "Temple and stepwell in one compound"
+    },
+    {
+      "plan_id": 10,
+      "site_id": 10,
+      "layout_type": "Walled city",
+      "orientation": "Irregular",
+      "has_citadel": true,
+      "description": "Sultanate city with baolis and tanks"
+    },
+    {
+      "plan_id": 11,
+      "site_id": 12,
+      "layout_type": "Village with stepwell",
+      "orientation": "North-South entry",
+      "has_citadel": false,
+      "description": "Stepwell as community gathering space"
+    },
+    {
+      "plan_id": 12,
+      "site_id": 13,
+      "layout_type": "Walled city",
+      "orientation": "Irregular",
+      "has_citadel": true,
+      "description": "Sultanate city with stepwells and lakes"
+    },
+    {
+      "plan_id": 13,
+      "site_id": 15,
+      "layout_type": "Concentric urban core",
+      "orientation": "Around royal centre",
+      "has_citadel": true,
+      "description": "Sacred centre, royal centre and canal-fed fields"
+    },
+    {
+      "plan_id": 14,
+      "site_id": 16,
+      "layout_type": "Concentric temple streets",
+      "orientation": "Square concentric streets",
+      "has_citadel": false,
+      "description": "Streets around the Meenakshi temple"
+    },
+    {
+      "plan_id": 15,
+      "site_id": 17,
+      "layout_type": "Temple capital",
+      "orientation": "East-West",
+      "has_citadel": true,
+      "description": "Chola capital with palace area and large tank"
+    },
+    {
+      "plan_id": 16,
+      "site_id": 18,
+      "layout_type": "Tank-based settlement",
+      "orientation": "Along tank bund",
+      "has_citadel": false,
+      "description": "Village economy dependent on the Veeranam tank"
+    }
+  ],
+  "structure_type": [
+    {
+      "type_id": 1,
+      "type_name": "Stepwell (Vav)",
+      "category": "Storage and access",
+      "description": "Multi-storey stepped well, Gujarati style"
+    },
+    {
+      "type_id": 2,
+      "type_name": "Stepwell (Baoli)",
+      "category": "Storage and access",
+      "description": "Stepped well, north Indian style"
+    },
+    {
+      "type_id": 3,
+      "type_name": "Stepped Kund",
+      "category": "Storage and ritual",
+      "description": "Stepped rectangular tank before a temple"
+    },
+    {
+      "type_id": 4,
+      "type_name": "Reservoir",
+      "category": "Storage",
+      "description": "Large water storage basin"
+    },
+    {
+      "type_id": 5,
+      "type_name": "Irrigation Tank (Eri)",
+      "category": "Storage and irrigation",
+      "description": "Bunded tank fed by channels"
+    },
+    {
+      "type_id": 6,
+      "type_name": "Temple Tank (Teppakulam)",
+      "category": "Ritual",
+      "description": "Large temple tank with central pavilion"
+    },
+    {
+      "type_id": 7,
+      "type_name": "Pushkarani",
+      "category": "Ritual",
+      "description": "Square stepped tank"
+    },
+    {
+      "type_id": 8,
+      "type_name": "Canal",
+      "category": "Conveyance",
+      "description": "Open channel carrying water"
+    },
+    {
+      "type_id": 9,
+      "type_name": "Aqueduct",
+      "category": "Conveyance",
+      "description": "Raised channel crossing low ground"
+    },
+    {
+      "type_id": 10,
+      "type_name": "Anicut (Weir)",
+      "category": "Flow control",
+      "description": "Barrier regulating a river"
+    },
+    {
+      "type_id": 11,
+      "type_name": "Dockyard",
+      "category": "Navigation",
+      "description": "Basin for ships"
+    },
+    {
+      "type_id": 12,
+      "type_name": "Bathing Pool",
+      "category": "Bathing",
+      "description": "Public ritual or ceremonial bath"
+    },
+    {
+      "type_id": 13,
+      "type_name": "Drainage System",
+      "category": "Drainage",
+      "description": "Covered street drains and sumps"
+    },
+    {
+      "type_id": 14,
+      "type_name": "Cistern",
+      "category": "Storage",
+      "description": "Small closed or open water tank"
+    },
+    {
+      "type_id": 15,
+      "type_name": "Dam / Bund",
+      "category": "Flow control",
+      "description": "Embankment holding back water"
+    }
+  ],
+  "water_structure": [
+    {
+      "structure_id": 1,
+      "structure_name": "Great Bath",
+      "site_id": 1,
+      "type_id": 12,
+      "builder_id": 1,
+      "construction_year": -2500,
+      "year_certainty": "Approx",
+      "renovated_from": null,
+      "condition": "Ruins (UNESCO site)",
+      "summary": "A brick-lined basin at Mohenjo-daro and one of the most recognizable hydraulic works of the Indus civilization.",
+      "image_key": "harappan"
+    },
+    {
+      "structure_id": 2,
+      "structure_name": "Mohenjo-daro Drainage System",
+      "site_id": 1,
+      "type_id": 13,
+      "builder_id": 1,
+      "construction_year": -2500,
+      "year_certainty": "Approx",
+      "renovated_from": null,
+      "condition": "Ruins (UNESCO site)",
+      "summary": "An urban network of drainage channels in the planned Harappan settlement at Mohenjo-daro.",
+      "image_key": "harappan"
+    },
+    {
+      "structure_id": 3,
+      "structure_name": "Dholavira Reservoirs",
+      "site_id": 2,
+      "type_id": 4,
+      "builder_id": 1,
+      "construction_year": -2500,
+      "year_certainty": "Approx",
+      "renovated_from": null,
+      "condition": "Partially preserved (UNESCO site)",
+      "summary": "A reservoir network that collected seasonal water within the fortified Harappan city of Dholavira.",
+      "image_key": "harappan"
+    },
+    {
+      "structure_id": 4,
+      "structure_name": "Lothal Dockyard",
+      "site_id": 3,
+      "type_id": 11,
+      "builder_id": 1,
+      "construction_year": -2400,
+      "year_certainty": "Approx",
+      "renovated_from": null,
+      "condition": "Ruins",
+      "summary": "The large basin beside Lothal’s Harappan settlement has channels described as an inlet and an outlet. India’s UNESCO tentative-list submission interprets it as a tidal dockyard.",
+      "image_key": null
+    },
+    {
+      "structure_id": 5,
+      "structure_name": "Rani ki Vav",
+      "site_id": 7,
+      "type_id": 1,
+      "builder_id": 2,
+      "construction_year": 1063,
+      "year_certainty": "Approx",
+      "renovated_from": null,
+      "condition": "Well preserved (UNESCO site)",
+      "summary": "An eleventh-century stepwell at Patan, with a stepped descent, successive pavilions and richly worked sculpture.",
+      "image_key": "stepwell"
+    },
+    {
+      "structure_id": 6,
+      "structure_name": "Surya Kund, Modhera",
+      "site_id": 8,
+      "type_id": 3,
+      "builder_id": 3,
+      "construction_year": 1026,
+      "year_certainty": "Approx",
+      "renovated_from": null,
+      "condition": "Well preserved",
+      "summary": null,
+      "image_key": null
+    },
+    {
+      "structure_id": 7,
+      "structure_name": "Chand Baori",
+      "site_id": 9,
+      "type_id": 2,
+      "builder_id": 4,
+      "construction_year": 850,
+      "year_certainty": "Approx",
+      "renovated_from": null,
+      "condition": "Well preserved",
+      "summary": "A deep stepped well at Abhaneri, defined by geometric flights of stairs and a pavilion on its fourth side.",
+      "image_key": "hero"
+    },
+    {
+      "structure_id": 8,
+      "structure_name": "Agrasen ki Baoli",
+      "site_id": 10,
+      "type_id": 2,
+      "builder_id": 14,
+      "construction_year": 1400,
+      "year_certainty": "Approx",
+      "renovated_from": null,
+      "condition": "Protected monument",
+      "summary": null,
+      "image_key": null
+    },
+    {
+      "structure_id": 9,
+      "structure_name": "Adalaj Stepwell",
+      "site_id": 12,
+      "type_id": 1,
+      "builder_id": 11,
+      "construction_year": 1498,
+      "year_certainty": "Documented",
+      "renovated_from": null,
+      "condition": "Well preserved",
+      "summary": null,
+      "image_key": null
+    },
+    {
+      "structure_id": 10,
+      "structure_name": "Dada Harir Stepwell",
+      "site_id": 13,
+      "type_id": 1,
+      "builder_id": 12,
+      "construction_year": 1499,
+      "year_certainty": "Documented",
+      "renovated_from": null,
+      "condition": "Well preserved",
+      "summary": null,
+      "image_key": null
+    },
+    {
+      "structure_id": 11,
+      "structure_name": "Kallanai (Grand Anicut)",
+      "site_id": 14,
+      "type_id": 10,
+      "builder_id": 5,
+      "construction_year": 150,
+      "year_certainty": "Approx",
+      "renovated_from": null,
+      "condition": "In use",
+      "summary": "The Grand Anicut is a historic diversion structure on the Kaveri associated with irrigation in the delta.",
+      "image_key": "tank"
+    },
+    {
+      "structure_id": 12,
+      "structure_name": "Veeranam Tank",
+      "site_id": 18,
+      "type_id": 5,
+      "builder_id": 6,
+      "construction_year": 920,
+      "year_certainty": "Approx",
+      "renovated_from": null,
+      "condition": "In use",
+      "summary": "Veeranam is a historic artificial lake near Kattumannarkoil. Cuddalore district dates it to the tenth century and credits Rajaditya Chola.",
+      "image_key": null
+    },
+    {
+      "structure_id": 13,
+      "structure_name": "Chola Gangam Tank",
+      "site_id": 17,
+      "type_id": 5,
+      "builder_id": 7,
+      "construction_year": 1025,
+      "year_certainty": "Approx",
+      "renovated_from": null,
+      "condition": "Partially in use",
+      "summary": "Chola Gangam is the lake the district history associates with Rajendra I and the establishment of his capital at Gangaikonda Cholapuram.",
+      "image_key": null
+    },
+    {
+      "structure_id": 14,
+      "structure_name": "Royal Enclosure Stepped Tank, Hampi",
+      "site_id": 15,
+      "type_id": 7,
+      "builder_id": null,
+      "construction_year": null,
+      "year_certainty": "Date not securely documented",
+      "renovated_from": null,
+      "condition": "Restored (UNESCO site)",
+      "summary": "The Royal Enclosure pushkarani is the square stepped tank identified as STR-4 by the Archaeological Survey of India. Dressed basalt blocks form five descending landings above a granite-paved floor.",
+      "image_key": "tank"
+    },
+    {
+      "structure_id": 15,
+      "structure_name": "Basavanna Canal, Hampi",
+      "site_id": 15,
+      "type_id": 8,
+      "builder_id": null,
+      "construction_year": 1400,
+      "year_certainty": "Approx",
+      "renovated_from": null,
+      "condition": "Partially in use",
+      "summary": null,
+      "image_key": null
+    },
+    {
+      "structure_id": 16,
+      "structure_name": "Mariamman Teppakulam",
+      "site_id": 16,
+      "type_id": 6,
+      "builder_id": 8,
+      "construction_year": 1645,
+      "year_certainty": "Approx",
+      "renovated_from": null,
+      "condition": "In use",
+      "summary": "Mariamman Teppakulam is a large square tank in eastern Madurai. The district account attributes it to King Thirumalai Nayak and records its use during the annual float festival.",
+      "image_key": null
+    },
+    {
+      "structure_id": 17,
+      "structure_name": "Hauz-i-Alai (Hauz Khas Tank)",
+      "site_id": 11,
+      "type_id": 4,
+      "builder_id": 9,
+      "construction_year": null,
+      "year_certainty": "Early 1300s",
+      "renovated_from": null,
+      "condition": "Partly silted",
+      "summary": "Alauddin Khalji’s reservoir supplied Siri. INTACH dates construction to the early 1300s, while other catalogue sources give different years.",
+      "image_key": "tank"
+    },
+    {
+      "structure_id": 18,
+      "structure_name": "Hauz Khas Tank (Tughlaq restoration)",
+      "site_id": 11,
+      "type_id": 4,
+      "builder_id": 10,
+      "construction_year": null,
+      "year_certainty": "1350s",
+      "renovated_from": 17,
+      "condition": "Partly silted",
+      "summary": "INTACH dates Firuz Shah Tughlaq’s restoration of the tank’s water supply to the 1350s. The same account connects his reign to a madrasa beside the tank.",
+      "image_key": "tank"
+    },
+    {
+      "structure_id": 19,
+      "structure_name": "Grand Anicut (Cotton restoration)",
+      "site_id": 14,
+      "type_id": 10,
+      "builder_id": 15,
+      "construction_year": 1836,
+      "year_certainty": "Approximate restoration stage",
+      "renovated_from": 11,
+      "condition": "In use",
+      "summary": "A nineteenth-century remodelling associated with Arthur Cotton, retained to track the older structure’s later history.",
+      "image_key": "tank"
+    },
+    {
+      "structure_id": 20,
+      "structure_name": "Eastern Reservoir",
+      "site_id": 2,
+      "type_id": 4,
+      "builder_id": null,
+      "construction_year": null,
+      "year_certainty": "Not dated",
+      "renovated_from": null,
+      "condition": null,
+      "summary": "The eastern reservoir is one of the identified components of the settlement’s hydraulic system.",
+      "image_key": null
+    },
+    {
+      "structure_id": 21,
+      "structure_name": "Southern Reservoir Series",
+      "site_id": 2,
+      "type_id": 4,
+      "builder_id": null,
+      "construction_year": null,
+      "year_certainty": "Not dated",
+      "renovated_from": null,
+      "condition": null,
+      "summary": "The nomination dossier identifies a series of reservoirs on the southern side.",
+      "image_key": null
+    },
+    {
+      "structure_id": 22,
+      "structure_name": "Castle Runoff Collection",
+      "site_id": 2,
+      "type_id": 8,
+      "builder_id": null,
+      "construction_year": null,
+      "year_certainty": "Not dated",
+      "renovated_from": null,
+      "condition": null,
+      "summary": "Surface flow from the Castle was collected as part of the hydraulic network.",
+      "image_key": null
+    },
+    {
+      "structure_id": 23,
+      "structure_name": "Bailey Underground Drainage",
+      "site_id": 2,
+      "type_id": 13,
+      "builder_id": null,
+      "construction_year": null,
+      "year_certainty": "Not dated",
+      "renovated_from": null,
+      "condition": null,
+      "summary": "Underground channels captured and redirected surface runoff.",
+      "image_key": null
+    },
+    {
+      "structure_id": 24,
+      "structure_name": "Queen’s Bath",
+      "site_id": 15,
+      "type_id": 12,
+      "builder_id": null,
+      "construction_year": null,
+      "year_certainty": "Not dated",
+      "renovated_from": null,
+      "condition": null,
+      "summary": "The bath is a secular building among the remains of the Vijayanagara capital.",
+      "image_key": null
+    },
+    {
+      "structure_id": 25,
+      "structure_name": "Panna Meena ka Kund",
+      "site_id": 19,
+      "type_id": 3,
+      "builder_id": null,
+      "construction_year": null,
+      "year_certainty": "Not dated",
+      "renovated_from": null,
+      "condition": null,
+      "summary": "The Ministry of Jal Shakti illustrates this site in its overview of Indian stepwells.",
+      "image_key": null
+    },
+    {
+      "structure_id": 26,
+      "structure_name": "Raniji ki Baori",
+      "site_id": 20,
+      "type_id": 2,
+      "builder_id": null,
+      "construction_year": 1699,
+      "year_certainty": "Approximate",
+      "renovated_from": null,
+      "condition": null,
+      "summary": "The structure is one of a substantial group of baoris in Bundi.",
+      "image_key": null
+    },
+    {
+      "structure_id": 27,
+      "structure_name": "Dabhai Kund",
+      "site_id": 20,
+      "type_id": 3,
+      "builder_id": null,
+      "construction_year": null,
+      "year_certainty": "Not dated",
+      "renovated_from": null,
+      "condition": null,
+      "summary": "The kund is a historic stepped water structure in Bundi.",
+      "image_key": null
+    },
+    {
+      "structure_id": 28,
+      "structure_name": "Hadi Rani Kund",
+      "site_id": 21,
+      "type_id": 3,
+      "builder_id": null,
+      "construction_year": null,
+      "year_certainty": "Not dated",
+      "renovated_from": null,
+      "condition": null,
+      "summary": "The protected stepwell is also called Hadi Rani ki Baori.",
+      "image_key": null
+    },
+    {
+      "structure_id": 29,
+      "structure_name": "Neemrana Baori",
+      "site_id": 22,
+      "type_id": 2,
+      "builder_id": null,
+      "construction_year": null,
+      "year_certainty": "Not dated",
+      "renovated_from": null,
+      "condition": null,
+      "summary": "The subterranean stepwell sits near Neemrana Fort.",
+      "image_key": null
+    },
+    {
+      "structure_id": 30,
+      "structure_name": "Bhandarej Baori",
+      "site_id": 23,
+      "type_id": 2,
+      "builder_id": null,
+      "construction_year": 1732,
+      "year_certainty": "Reported by the Dausa district survey",
+      "renovated_from": null,
+      "condition": null,
+      "summary": "The Dausa district survey dates Bhandarej Baodi to 1732 and describes a five-storey stepwell with carvings of animals and birds.",
+      "image_key": null
+    },
+    {
+      "structure_id": 31,
+      "structure_name": "Toorji ka Jhalra",
+      "site_id": 24,
+      "type_id": 2,
+      "builder_id": null,
+      "construction_year": 1745,
+      "year_certainty": "Approximate",
+      "renovated_from": null,
+      "condition": null,
+      "summary": "The tourism account dates the stepwell approximately to the 1740s.",
+      "image_key": null
+    },
+    {
+      "structure_id": 32,
+      "structure_name": "Rajon ki Baoli",
+      "site_id": 25,
+      "type_id": 2,
+      "builder_id": null,
+      "construction_year": null,
+      "year_certainty": "Not dated",
+      "renovated_from": null,
+      "condition": null,
+      "summary": "The structure is also called Rajon ki Bain.",
+      "image_key": null
+    },
+    {
+      "structure_id": 33,
+      "structure_name": "Gandhak ki Baoli",
+      "site_id": 25,
+      "type_id": 2,
+      "builder_id": null,
+      "construction_year": 1230,
+      "year_certainty": "Approximate",
+      "renovated_from": null,
+      "condition": null,
+      "summary": "The journal attributes the construction to Iltutmish.",
+      "image_key": null
+    },
+    {
+      "structure_id": 34,
+      "structure_name": "Hauz-i-Shamsi",
+      "site_id": 25,
+      "type_id": 4,
+      "builder_id": null,
+      "construction_year": null,
+      "year_certainty": "Not dated",
+      "renovated_from": null,
+      "condition": null,
+      "summary": "The Delhi heritage walk documents the Hauz-e-Shamshi water site in Mehrauli.",
+      "image_key": null
+    },
+    {
+      "structure_id": 35,
+      "structure_name": "Mughal Jharna",
+      "site_id": 25,
+      "type_id": 8,
+      "builder_id": null,
+      "construction_year": null,
+      "year_certainty": "Not dated",
+      "renovated_from": null,
+      "condition": null,
+      "summary": "The jharna is identified on the heritage walk as a Mughal-period water feature.",
+      "image_key": null
+    },
+    {
+      "structure_id": 36,
+      "structure_name": "Nizamuddin Baoli",
+      "site_id": 26,
+      "type_id": 2,
+      "builder_id": null,
+      "construction_year": null,
+      "year_certainty": "Not dated",
+      "renovated_from": null,
+      "condition": null,
+      "summary": "Delhi Tourism identifies it as one of the oldest surviving baolis in Delhi.",
+      "image_key": null
+    },
+    {
+      "structure_id": 37,
+      "structure_name": "Arab ki Sarai Baoli",
+      "site_id": 27,
+      "type_id": 2,
+      "builder_id": null,
+      "construction_year": null,
+      "year_certainty": "Not dated",
+      "renovated_from": null,
+      "condition": null,
+      "summary": "The baoli lies in the sarai near Humayun’s Tomb.",
+      "image_key": null
+    },
+    {
+      "structure_id": 38,
+      "structure_name": "Purana Qila Baoli",
+      "site_id": 28,
+      "type_id": 2,
+      "builder_id": null,
+      "construction_year": null,
+      "year_certainty": "Not dated",
+      "renovated_from": null,
+      "condition": null,
+      "summary": "The stepped well is described as sandstone.",
+      "image_key": null
+    },
+    {
+      "structure_id": 39,
+      "structure_name": "Feroz Shah Kotla Baoli",
+      "site_id": 29,
+      "type_id": 2,
+      "builder_id": null,
+      "construction_year": null,
+      "year_certainty": "Not dated",
+      "renovated_from": null,
+      "condition": null,
+      "summary": "The well is unusual among Delhi baolis for its circular plan.",
+      "image_key": null
+    },
+    {
+      "structure_id": 40,
+      "structure_name": "Lal Qila Baoli",
+      "site_id": 30,
+      "type_id": 2,
+      "builder_id": null,
+      "construction_year": null,
+      "year_certainty": "Not dated",
+      "renovated_from": null,
+      "condition": null,
+      "summary": "The government inventory records a baoli at Lal Qila.",
+      "image_key": null
+    },
+    {
+      "structure_id": 41,
+      "structure_name": "Mata Bhavani Vav",
+      "site_id": 13,
+      "type_id": 1,
+      "builder_id": null,
+      "construction_year": null,
+      "year_certainty": "Not dated",
+      "renovated_from": null,
+      "condition": null,
+      "summary": "Ahmedabad’s heritage catalogue documents the site as a stepwell.",
+      "image_key": null
+    },
+    {
+      "structure_id": 42,
+      "structure_name": "Champaner Water Installations",
+      "site_id": 31,
+      "type_id": 4,
+      "builder_id": null,
+      "construction_year": null,
+      "year_certainty": "Not dated",
+      "renovated_from": null,
+      "condition": null,
+      "summary": "Water-retaining structures survive within the archaeological park.",
+      "image_key": null
+    },
+    {
+      "structure_id": 43,
+      "structure_name": "Adi Kadi Vav",
+      "site_id": 32,
+      "type_id": 1,
+      "builder_id": null,
+      "construction_year": null,
+      "year_certainty": "Not dated",
+      "renovated_from": null,
+      "condition": null,
+      "summary": "The tourism account dates the stepwell to the fifteenth century.",
+      "image_key": null
+    },
+    {
+      "structure_id": 44,
+      "structure_name": "Navghan Kuvo",
+      "site_id": 32,
+      "type_id": 1,
+      "builder_id": null,
+      "construction_year": null,
+      "year_certainty": "Not dated",
+      "renovated_from": null,
+      "condition": null,
+      "summary": "Gujarat Tourism places the stepwell in the early eleventh century or earlier.",
+      "image_key": null
+    },
+    {
+      "structure_id": 45,
+      "structure_name": "Bhojtal (Upper Lake)",
+      "site_id": 33,
+      "type_id": 4,
+      "builder_id": null,
+      "construction_year": null,
+      "year_certainty": "Not dated",
+      "renovated_from": null,
+      "condition": null,
+      "summary": "Bhojtal is Bhopal’s eleventh-century Upper Lake. It was formed by constructing an earth embankment across the Kolans River, and it now forms the Bhoj Wetland with the adjoining Lower Lake.",
+      "image_key": null
+    },
+    {
+      "structure_id": 46,
+      "structure_name": "Gadsisar Lake",
+      "site_id": 34,
+      "type_id": 4,
+      "builder_id": null,
+      "construction_year": 1400,
+      "year_certainty": "Approximate",
+      "renovated_from": null,
+      "condition": null,
+      "summary": "The reservoir lies outside the historic city walls.",
+      "image_key": null
+    },
+    {
+      "structure_id": 47,
+      "structure_name": "Grand Anicut (1840s remodelling)",
+      "site_id": 14,
+      "type_id": 10,
+      "builder_id": null,
+      "construction_year": 1844,
+      "year_certainty": "Approximate",
+      "renovated_from": 19,
+      "condition": null,
+      "summary": "The archive account places the subsequent remodelling in 1843–45.",
+      "image_key": null
+    },
+    {
+      "structure_id": 48,
+      "structure_name": "Ramappa Lake",
+      "site_id": 35,
+      "type_id": 4,
+      "builder_id": null,
+      "construction_year": null,
+      "year_certainty": "Not dated",
+      "renovated_from": null,
+      "condition": null,
+      "summary": "The reservoir is an artificial water body built by the Kakatiyas.",
+      "image_key": null
+    },
+    {
+      "structure_id": 49,
+      "structure_name": "Ramappa Irrigation Canals",
+      "site_id": 35,
+      "type_id": 8,
+      "builder_id": null,
+      "construction_year": null,
+      "year_certainty": "Not dated",
+      "renovated_from": null,
+      "condition": null,
+      "summary": "The canals carried water from the reservoir to fields and settlements.",
+      "image_key": null
+    },
+    {
+      "structure_id": 50,
+      "structure_name": "Great Step-well, Fatehpur Sikri",
+      "site_id": 36,
+      "type_id": 2,
+      "builder_id": null,
+      "construction_year": null,
+      "year_certainty": "Not dated",
+      "renovated_from": null,
+      "condition": null,
+      "summary": "The archaeological archive identifies a Great Step-well at Fatehpur Sikri.",
+      "image_key": null
+    },
+    {
+      "structure_id": 51,
+      "structure_name": "Anup Talao",
+      "site_id": 36,
+      "type_id": 6,
+      "builder_id": null,
+      "construction_year": null,
+      "year_certainty": "Not dated",
+      "renovated_from": null,
+      "condition": null,
+      "summary": "The palace tank was fed from the waterworks near the Elephant Gate.",
+      "image_key": null
+    },
+    {
+      "structure_id": 52,
+      "structure_name": "Jami Masjid Underground Reservoir",
+      "site_id": 36,
+      "type_id": 14,
+      "builder_id": null,
+      "construction_year": null,
+      "year_certainty": "Not dated",
+      "renovated_from": null,
+      "condition": null,
+      "summary": "The account identifies an underground reservoir, referred to as a birka, associated with the Jami Masjid.",
+      "image_key": null
+    },
+    {
+      "structure_id": 53,
+      "structure_name": "Khari Baoli",
+      "site_id": 30,
+      "type_id": 2,
+      "builder_id": null,
+      "construction_year": null,
+      "year_certainty": "Not dated",
+      "renovated_from": null,
+      "condition": null,
+      "summary": "The government history places the stepwell in the time of Shah Jahan.",
+      "image_key": null
+    },
+    {
+      "structure_id": 54,
+      "structure_name": "Harappa Urban Drains",
+      "site_id": 4,
+      "type_id": 13,
+      "builder_id": null,
+      "construction_year": null,
+      "year_certainty": "Not dated",
+      "renovated_from": null,
+      "condition": null,
+      "summary": "The Harappa Archaeological Research Project documents a network of urban drains that took wastewater away from the site’s wells and toward the edge of the settlement.",
+      "image_key": "harappan"
+    },
+    {
+      "structure_id": 55,
+      "structure_name": "Kalibangan Brick Drains",
+      "site_id": 5,
+      "type_id": 13,
+      "builder_id": null,
+      "construction_year": null,
+      "year_certainty": "Not dated",
+      "renovated_from": null,
+      "condition": null,
+      "summary": "Excavation at Kalibangan identified drains of sun-dried brick and fired brick, including a channel with two surviving sides.",
+      "image_key": "harappan"
+    },
+    {
+      "structure_id": 56,
+      "structure_name": "Rakhigarhi Settlement Drains",
+      "site_id": 6,
+      "type_id": 13,
+      "builder_id": null,
+      "construction_year": null,
+      "year_certainty": "Not dated",
+      "renovated_from": null,
+      "condition": null,
+      "summary": "The Archaeological Survey of India identifies drainage works among excavated features of the Early and Mature Harappan settlement at Rakhigarhi.",
+      "image_key": "harappan"
+    },
+    {
+      "structure_id": 57,
+      "structure_name": "Vitthala Temple Pushkarani, Hampi",
+      "site_id": 15,
+      "type_id": 7,
+      "builder_id": null,
+      "construction_year": null,
+      "year_certainty": "Date not securely documented",
+      "renovated_from": null,
+      "condition": null,
+      "image_key": "tank",
+      "summary": "The stepped tank of the Vitthala Temple complex has a central Vasantotsava pavilion, wells, and a network of water channels, as documented by UNESCO."
+    }
+  ],
+  "material": [
+    {
+      "material_id": 1,
+      "material_name": "Baked brick",
+      "material_type": "Masonry"
+    },
+    {
+      "material_id": 2,
+      "material_name": "Mud brick",
+      "material_type": "Masonry"
+    },
+    {
+      "material_id": 3,
+      "material_name": "Bitumen",
+      "material_type": "Waterproofing"
+    },
+    {
+      "material_id": 4,
+      "material_name": "Sandstone",
+      "material_type": "Stone"
+    },
+    {
+      "material_id": 5,
+      "material_name": "Granite",
+      "material_type": "Stone"
+    },
+    {
+      "material_id": 6,
+      "material_name": "Limestone",
+      "material_type": "Stone"
+    },
+    {
+      "material_id": 7,
+      "material_name": "Lime mortar",
+      "material_type": "Binder"
+    },
+    {
+      "material_id": 8,
+      "material_name": "Dressed stone",
+      "material_type": "Stone"
+    },
+    {
+      "material_id": 9,
+      "material_name": "Laterite",
+      "material_type": "Stone"
+    },
+    {
+      "material_id": 10,
+      "material_name": "Basalt",
+      "material_type": "Stone"
+    },
+    {
+      "material_id": 11,
+      "material_name": "Gypsum plaster",
+      "material_type": "Binder"
+    },
+    {
+      "material_id": 12,
+      "material_name": "Timber",
+      "material_type": "Organic"
+    },
+    {
+      "material_id": 13,
+      "material_name": "Rubble masonry",
+      "material_type": "Masonry"
+    },
+    {
+      "material_id": 14,
+      "material_name": "Iron clamps",
+      "material_type": "Metal"
+    },
+    {
+      "material_id": 15,
+      "material_name": "Compacted earth",
+      "material_type": "Earthwork"
+    }
+  ],
+  "structure_material": [
+    {
+      "structure_id": 1,
+      "material_id": 1
+    },
+    {
+      "structure_id": 1,
+      "material_id": 3
+    },
+    {
+      "structure_id": 1,
+      "material_id": 11
+    },
+    {
+      "structure_id": 2,
+      "material_id": 1
+    },
+    {
+      "structure_id": 2,
+      "material_id": 11
+    },
+    {
+      "structure_id": 3,
+      "material_id": 13
+    },
+    {
+      "structure_id": 3,
+      "material_id": 6
+    },
+    {
+      "structure_id": 4,
+      "material_id": 1
+    },
+    {
+      "structure_id": 4,
+      "material_id": 2
+    },
+    {
+      "structure_id": 5,
+      "material_id": 4
+    },
+    {
+      "structure_id": 6,
+      "material_id": 4
+    },
+    {
+      "structure_id": 7,
+      "material_id": 8
+    },
+    {
+      "structure_id": 8,
+      "material_id": 13
+    },
+    {
+      "structure_id": 8,
+      "material_id": 7
+    },
+    {
+      "structure_id": 9,
+      "material_id": 4
+    },
+    {
+      "structure_id": 10,
+      "material_id": 4
+    },
+    {
+      "structure_id": 11,
+      "material_id": 13
+    },
+    {
+      "structure_id": 12,
+      "material_id": 15
+    },
+    {
+      "structure_id": 13,
+      "material_id": 15
+    },
+    {
+      "structure_id": 14,
+      "material_id": 5
+    },
+    {
+      "structure_id": 15,
+      "material_id": 5
+    },
+    {
+      "structure_id": 15,
+      "material_id": 13
+    },
+    {
+      "structure_id": 16,
+      "material_id": 5
+    },
+    {
+      "structure_id": 16,
+      "material_id": 7
+    },
+    {
+      "structure_id": 17,
+      "material_id": 13
+    },
+    {
+      "structure_id": 17,
+      "material_id": 7
+    },
+    {
+      "structure_id": 18,
+      "material_id": 13
+    },
+    {
+      "structure_id": 19,
+      "material_id": 8
+    },
+    {
+      "structure_id": 19,
+      "material_id": 7
+    },
+    {
+      "structure_id": 38,
+      "material_id": 4
+    }
+  ],
+  "water_source": [
+    {
+      "source_id": 1,
+      "source_name": "Indus River",
+      "source_type": "River"
+    },
+    {
+      "source_id": 2,
+      "source_name": "Mansar Stream",
+      "source_type": "Seasonal stream"
+    },
+    {
+      "source_id": 3,
+      "source_name": "Manhar Stream",
+      "source_type": "Seasonal stream"
+    },
+    {
+      "source_id": 4,
+      "source_name": "Monsoon rainwater",
+      "source_type": "Rainfall"
+    },
+    {
+      "source_id": 5,
+      "source_name": "Groundwater aquifer",
+      "source_type": "Groundwater"
+    },
+    {
+      "source_id": 6,
+      "source_name": "Sabarmati River",
+      "source_type": "River"
+    },
+    {
+      "source_id": 7,
+      "source_name": "Saraswati palaeochannel",
+      "source_type": "Palaeochannel"
+    },
+    {
+      "source_id": 8,
+      "source_name": "Kaveri River",
+      "source_type": "River"
+    },
+    {
+      "source_id": 9,
+      "source_name": "Kollidam (Coleroon)",
+      "source_type": "River"
+    },
+    {
+      "source_id": 10,
+      "source_name": "Vaigai River",
+      "source_type": "River"
+    },
+    {
+      "source_id": 11,
+      "source_name": "Tungabhadra River",
+      "source_type": "River"
+    },
+    {
+      "source_id": 12,
+      "source_name": "Catchment runoff",
+      "source_type": "Rainfall"
+    },
+    {
+      "source_id": 13,
+      "source_name": "Tidal creek",
+      "source_type": "Tidal"
+    },
+    {
+      "source_id": 14,
+      "source_name": "Vadavar channel",
+      "source_type": "Canal"
+    },
+    {
+      "source_id": 15,
+      "source_name": "Local seasonal streams",
+      "source_type": "Seasonal stream"
+    }
+  ],
+  "structure_source": [
+    {
+      "structure_id": 1,
+      "source_id": 5
+    },
+    {
+      "structure_id": 3,
+      "source_id": 2
+    },
+    {
+      "structure_id": 3,
+      "source_id": 3
+    },
+    {
+      "structure_id": 3,
+      "source_id": 4
+    },
+    {
+      "structure_id": 4,
+      "source_id": 13
+    },
+    {
+      "structure_id": 5,
+      "source_id": 7
+    },
+    {
+      "structure_id": 5,
+      "source_id": 5
+    },
+    {
+      "structure_id": 5,
+      "source_id": 4
+    },
+    {
+      "structure_id": 6,
+      "source_id": 5
+    },
+    {
+      "structure_id": 6,
+      "source_id": 4
+    },
+    {
+      "structure_id": 7,
+      "source_id": 4
+    },
+    {
+      "structure_id": 7,
+      "source_id": 5
+    },
+    {
+      "structure_id": 8,
+      "source_id": 5
+    },
+    {
+      "structure_id": 8,
+      "source_id": 4
+    },
+    {
+      "structure_id": 9,
+      "source_id": 5
+    },
+    {
+      "structure_id": 9,
+      "source_id": 4
+    },
+    {
+      "structure_id": 10,
+      "source_id": 5
+    },
+    {
+      "structure_id": 11,
+      "source_id": 8
+    },
+    {
+      "structure_id": 11,
+      "source_id": 9
+    },
+    {
+      "structure_id": 12,
+      "source_id": 14
+    },
+    {
+      "structure_id": 12,
+      "source_id": 9
+    },
+    {
+      "structure_id": 13,
+      "source_id": 15
+    },
+    {
+      "structure_id": 13,
+      "source_id": 4
+    },
+    {
+      "structure_id": 14,
+      "source_id": 11
+    },
+    {
+      "structure_id": 15,
+      "source_id": 11
+    },
+    {
+      "structure_id": 16,
+      "source_id": 10
+    },
+    {
+      "structure_id": 17,
+      "source_id": 12
+    },
+    {
+      "structure_id": 17,
+      "source_id": 4
+    },
+    {
+      "structure_id": 18,
+      "source_id": 12
+    },
+    {
+      "structure_id": 19,
+      "source_id": 8
+    },
+    {
+      "structure_id": 19,
+      "source_id": 9
+    }
+  ],
+  "engineering_feature": [
+    {
+      "structure_id": 1,
+      "feature_no": 1,
+      "feature_name": "Brick-lined pool",
+      "feature_type": "Basin",
+      "description": "Rectangular pool lined with fine baked brick"
+    },
+    {
+      "structure_id": 1,
+      "feature_no": 2,
+      "feature_name": "Bitumen waterproofing",
+      "feature_type": "Waterproofing",
+      "description": "Bitumen layer between brick courses"
+    },
+    {
+      "structure_id": 1,
+      "feature_no": 3,
+      "feature_name": "Corbelled outlet drain",
+      "feature_type": "Drain",
+      "description": "Drain carrying water out of the pool"
+    },
+    {
+      "structure_id": 2,
+      "feature_no": 1,
+      "feature_name": "Covered street drains",
+      "feature_type": "Drain",
+      "description": "Brick drains running along streets"
+    },
+    {
+      "structure_id": 2,
+      "feature_no": 2,
+      "feature_name": "Sumps and inspection holes",
+      "feature_type": "Maintenance",
+      "description": "Cleaning points along drain lines"
+    },
+    {
+      "structure_id": 3,
+      "feature_no": 1,
+      "feature_name": "Reservoir cascade",
+      "feature_type": "Storage",
+      "description": "Series of stone-walled reservoirs"
+    },
+    {
+      "structure_id": 3,
+      "feature_no": 2,
+      "feature_name": "Stone-cut channels",
+      "feature_type": "Conveyance",
+      "description": "Channels moving water between reservoirs"
+    },
+    {
+      "structure_id": 4,
+      "feature_no": 1,
+      "feature_name": "Tidal basin",
+      "feature_type": "Basin",
+      "description": "Large brick basin for ships"
+    },
+    {
+      "structure_id": 4,
+      "feature_no": 2,
+      "feature_name": "Inlet and spillway",
+      "feature_type": "Flow control",
+      "description": "Controls water level in the basin"
+    },
+    {
+      "structure_id": 5,
+      "feature_no": 1,
+      "feature_name": "Seven levels of steps",
+      "feature_type": "Access",
+      "description": "Stepped descent to the water"
+    },
+    {
+      "structure_id": 5,
+      "feature_no": 2,
+      "feature_name": "Sculpted wall panels",
+      "feature_type": "Decoration",
+      "description": "Carved panels along the corridor"
+    },
+    {
+      "structure_id": 5,
+      "feature_no": 3,
+      "feature_name": "Circular well shaft",
+      "feature_type": "Well",
+      "description": "Deep shaft at the rear of the stepwell"
+    },
+    {
+      "structure_id": 6,
+      "feature_no": 1,
+      "feature_name": "Terraced steps",
+      "feature_type": "Access",
+      "description": "Stepped sides of the rectangular kund"
+    },
+    {
+      "structure_id": 6,
+      "feature_no": 2,
+      "feature_name": "Small shrines in steps",
+      "feature_type": "Ritual",
+      "description": "Shrines set into the stepped terraces"
+    },
+    {
+      "structure_id": 7,
+      "feature_no": 1,
+      "feature_name": "Thirteen storeys",
+      "feature_type": "Structure",
+      "description": "Deep stepped well with many levels"
+    },
+    {
+      "structure_id": 7,
+      "feature_no": 2,
+      "feature_name": "Triangular step flights",
+      "feature_type": "Access",
+      "description": "Symmetric flights of steps on three sides"
+    },
+    {
+      "structure_id": 8,
+      "feature_no": 1,
+      "feature_name": "Long stepped descent",
+      "feature_type": "Access",
+      "description": "Steps leading to the well"
+    },
+    {
+      "structure_id": 8,
+      "feature_no": 2,
+      "feature_name": "Arched niches",
+      "feature_type": "Structure",
+      "description": "Arched recesses on side walls"
+    },
+    {
+      "structure_id": 9,
+      "feature_no": 1,
+      "feature_name": "Multi-storey pillared halls",
+      "feature_type": "Structure",
+      "description": "Pillared landings around the well"
+    },
+    {
+      "structure_id": 9,
+      "feature_no": 2,
+      "feature_name": "Carved pillars and niches",
+      "feature_type": "Decoration",
+      "description": "Sculpted pillars and wall niches"
+    },
+    {
+      "structure_id": 10,
+      "feature_no": 1,
+      "feature_name": "Stepped descent",
+      "feature_type": "Access",
+      "description": "Steps down to the water"
+    },
+    {
+      "structure_id": 11,
+      "feature_no": 1,
+      "feature_name": "Stone weir",
+      "feature_type": "Flow control",
+      "description": "Barrier across the Kaveri to divert water"
+    },
+    {
+      "structure_id": 11,
+      "feature_no": 2,
+      "feature_name": "Distribution to delta",
+      "feature_type": "Conveyance",
+      "description": "Channels spreading water over the delta"
+    },
+    {
+      "structure_id": 12,
+      "feature_no": 1,
+      "feature_name": "Earthen bund",
+      "feature_type": "Embankment",
+      "description": "Long embankment forming the tank"
+    },
+    {
+      "structure_id": 12,
+      "feature_no": 2,
+      "feature_name": "Sluices",
+      "feature_type": "Flow control",
+      "description": "Outlets feeding irrigation channels"
+    },
+    {
+      "structure_id": 13,
+      "feature_no": 1,
+      "feature_name": "Earthen bund",
+      "feature_type": "Embankment",
+      "description": "Large embankment forming the tank"
+    },
+    {
+      "structure_id": 14,
+      "feature_no": 1,
+      "feature_name": "Stepped basalt landings",
+      "feature_type": "Access",
+      "description": "ASI identifies dressed basalt blocks in the five descending landings and rectangular granite slabs at the bottom."
+    },
+    {
+      "structure_id": 15,
+      "feature_no": 1,
+      "feature_name": "Stone-lined channel",
+      "feature_type": "Conveyance",
+      "description": "Canal carrying river water to fields"
+    },
+    {
+      "structure_id": 16,
+      "feature_no": 1,
+      "feature_name": "Central pavilion",
+      "feature_type": "Structure",
+      "description": "Pavilion in the middle of the tank"
+    },
+    {
+      "structure_id": 16,
+      "feature_no": 2,
+      "feature_name": "Stepped enclosure",
+      "feature_type": "Access",
+      "description": "Stepped sides around the tank"
+    },
+    {
+      "structure_id": 17,
+      "feature_no": 1,
+      "feature_name": "Rubble embankment",
+      "feature_type": "Embankment",
+      "description": "Reservoir retained by masonry walls"
+    },
+    {
+      "structure_id": 18,
+      "feature_no": 1,
+      "feature_name": "Repaired embankment",
+      "feature_type": "Embankment",
+      "description": "Restoration of earlier reservoir walls"
+    },
+    {
+      "structure_id": 19,
+      "feature_no": 1,
+      "feature_name": "Strengthened weir",
+      "feature_type": "Flow control",
+      "description": "Repaired and improved sluices and facing"
+    }
+  ],
+  "treatise_reference": [
+    {
+      "ref_id": 1,
+      "title": "Arthashastra",
+      "author": "Kautilya",
+      "subject": "Statecraft, irrigation works and town administration",
+      "approx_date": "c. 3rd c. BCE - 3rd c. CE"
+    },
+    {
+      "ref_id": 2,
+      "title": "Brihat Samhita",
+      "author": "Varahamihira",
+      "subject": "Groundwater detection, architecture and town matters",
+      "approx_date": "c. 6th c. CE"
+    },
+    {
+      "ref_id": 3,
+      "title": "Manasara",
+      "author": "Unknown",
+      "subject": "Town planning, architecture and construction",
+      "approx_date": "c. 5th - 7th c. CE (disputed)"
+    },
+    {
+      "ref_id": 4,
+      "title": "Mayamata",
+      "author": "Unknown",
+      "subject": "Architecture, temples and tanks",
+      "approx_date": "c. 9th - 11th c. CE (disputed)"
+    },
+    {
+      "ref_id": 5,
+      "title": "Samarangana Sutradhara",
+      "author": "King Bhoja",
+      "subject": "Architecture and town planning",
+      "approx_date": "c. 11th c. CE"
+    },
+    {
+      "ref_id": 6,
+      "title": "Aparajitaprcchha",
+      "author": "Bhuvanadeva",
+      "subject": "Architecture and town planning",
+      "approx_date": "c. 12th c. CE"
+    },
+    {
+      "ref_id": 7,
+      "title": "Vishvakarma Prakasha",
+      "author": "Unknown",
+      "subject": "Vastu and building rules",
+      "approx_date": "Disputed"
+    },
+    {
+      "ref_id": 8,
+      "title": "Shilpa Prakasha",
+      "author": "Ramachandra Kaulacara",
+      "subject": "Temple architecture and sculpture",
+      "approx_date": "Disputed"
+    },
+    {
+      "ref_id": 9,
+      "title": "Kashyapa Shilpa",
+      "author": "Unknown",
+      "subject": "Architecture and sculpture rules",
+      "approx_date": "Disputed"
+    },
+    {
+      "ref_id": 10,
+      "title": "Isanasivagurudevapaddhati",
+      "author": "Isanasiva Gurudeva",
+      "subject": "Ritual and architecture",
+      "approx_date": "c. 12th c. CE (disputed)"
+    },
+    {
+      "ref_id": 11,
+      "title": "Matsya Purana (vastu chapters)",
+      "author": "Traditional",
+      "subject": "Building and town rules",
+      "approx_date": "c. 3rd - 6th c. CE (disputed)"
+    },
+    {
+      "ref_id": 12,
+      "title": "Agni Purana (vastu chapters)",
+      "author": "Traditional",
+      "subject": "Building and town rules",
+      "approx_date": "c. 8th - 10th c. CE (disputed)"
+    },
+    {
+      "ref_id": 13,
+      "title": "Krishi Parashara",
+      "author": "Parashara",
+      "subject": "Agriculture and water management",
+      "approx_date": "Disputed"
+    },
+    {
+      "ref_id": 14,
+      "title": "Vastusutra Upanishad",
+      "author": "Unknown",
+      "subject": "Principles of Vastu and image making",
+      "approx_date": "Disputed"
+    },
+    {
+      "ref_id": 15,
+      "title": "Vishnudharmottara Purana",
+      "author": "Traditional",
+      "subject": "Arts, architecture and sculpture",
+      "approx_date": "c. 5th - 7th c. CE (disputed)"
+    }
+  ],
+  "structure_reference": [
+    {
+      "structure_id": 11,
+      "ref_id": 1,
+      "relevance_note": "Thematic link: irrigation works in Arthashastra"
+    },
+    {
+      "structure_id": 12,
+      "ref_id": 1,
+      "relevance_note": "Thematic link: irrigation works in Arthashastra"
+    },
+    {
+      "structure_id": 13,
+      "ref_id": 1,
+      "relevance_note": "Thematic link: irrigation works in Arthashastra"
+    },
+    {
+      "structure_id": 15,
+      "ref_id": 1,
+      "relevance_note": "Thematic link: irrigation works in Arthashastra"
+    },
+    {
+      "structure_id": 16,
+      "ref_id": 1,
+      "relevance_note": "Thematic link: water works in Arthashastra"
+    },
+    {
+      "structure_id": 5,
+      "ref_id": 2,
+      "relevance_note": "Thematic link: groundwater detection in Brihat Samhita"
+    },
+    {
+      "structure_id": 6,
+      "ref_id": 2,
+      "relevance_note": "Thematic link: groundwater detection in Brihat Samhita"
+    },
+    {
+      "structure_id": 7,
+      "ref_id": 2,
+      "relevance_note": "Thematic link: groundwater detection in Brihat Samhita"
+    },
+    {
+      "structure_id": 8,
+      "ref_id": 2,
+      "relevance_note": "Thematic link: groundwater detection in Brihat Samhita"
+    },
+    {
+      "structure_id": 9,
+      "ref_id": 2,
+      "relevance_note": "Thematic link: groundwater detection in Brihat Samhita"
+    },
+    {
+      "structure_id": 10,
+      "ref_id": 2,
+      "relevance_note": "Thematic link: groundwater detection in Brihat Samhita"
+    },
+    {
+      "structure_id": 14,
+      "ref_id": 3,
+      "relevance_note": "Thematic link: tank and town planning in Manasara"
+    },
+    {
+      "structure_id": 16,
+      "ref_id": 3,
+      "relevance_note": "Thematic link: tank and town planning in Manasara"
+    },
+    {
+      "structure_id": 14,
+      "ref_id": 4,
+      "relevance_note": "Thematic link: temple tank rules in Mayamata"
+    },
+    {
+      "structure_id": 16,
+      "ref_id": 4,
+      "relevance_note": "Thematic link: temple tank rules in Mayamata"
+    }
+  ],
+  "inscription_record": [
+    {
+      "record_id": 1,
+      "structure_id": null,
+      "language": "Unknown (Indus)",
+      "script": "Indus script",
+      "approx_date": -2500,
+      "summary": "Large signboard of ten signs found at Dholavira",
+      "verification_status": "imported",
+      "site_id": 2
+    },
+    {
+      "record_id": 2,
+      "structure_id": null,
+      "language": "Unknown (Indus)",
+      "script": "Indus script",
+      "approx_date": -2400,
+      "summary": "Seals and sealings found at Lothal",
+      "verification_status": "imported",
+      "site_id": 3
+    },
+    {
+      "record_id": 3,
+      "structure_id": null,
+      "language": "Unknown (Indus)",
+      "script": "Indus script",
+      "approx_date": -2500,
+      "summary": "Seals found at Mohenjo-daro",
+      "verification_status": "imported",
+      "site_id": 1
+    },
+    {
+      "record_id": 4,
+      "structure_id": 9,
+      "language": "Sanskrit",
+      "script": "Devanagari",
+      "approx_date": 1499,
+      "summary": "Inscription recording the building of the stepwell",
+      "verification_status": "imported",
+      "site_id": null
+    },
+    {
+      "record_id": 5,
+      "structure_id": 10,
+      "language": "Arabic",
+      "script": "Arabic",
+      "approx_date": 1499,
+      "summary": "Inscription recording construction by Dhai Harir",
+      "verification_status": "imported",
+      "site_id": null
+    },
+    {
+      "record_id": 6,
+      "structure_id": null,
+      "language": "Sanskrit",
+      "script": "Devanagari",
+      "approx_date": 1026,
+      "summary": "Sun temple inscription at Modhera dated Vikram Samvat 1083",
+      "verification_status": "imported",
+      "site_id": 8
+    },
+    {
+      "record_id": 7,
+      "structure_id": null,
+      "language": "Persian",
+      "script": "Persian",
+      "approx_date": 1354,
+      "summary": "Inscriptions at Firoz Shah's tomb beside the tank",
+      "verification_status": "needs_review",
+      "site_id": 11
+    },
+    {
+      "record_id": 8,
+      "structure_id": 12,
+      "language": "Tamil",
+      "script": "Tamil",
+      "approx_date": 920,
+      "summary": "Tamil records on Chola tank maintenance",
+      "verification_status": "needs_review",
+      "site_id": null
+    },
+    {
+      "record_id": 9,
+      "structure_id": 13,
+      "language": "Tamil",
+      "script": "Tamil",
+      "approx_date": 1025,
+      "summary": "Chola records on tank and sluice upkeep",
+      "verification_status": "needs_review",
+      "site_id": null
+    },
+    {
+      "record_id": 10,
+      "structure_id": 14,
+      "language": "Kannada",
+      "script": "Kannada",
+      "approx_date": 1500,
+      "summary": "Vijayanagara period records near Hampi",
+      "verification_status": "needs_review",
+      "site_id": null
+    },
+    {
+      "record_id": 11,
+      "structure_id": null,
+      "language": "Kannada",
+      "script": "Kannada",
+      "approx_date": 1400,
+      "summary": "Records on canal grants",
+      "verification_status": "needs_review",
+      "site_id": 15
+    },
+    {
+      "record_id": 12,
+      "structure_id": 16,
+      "language": "Tamil",
+      "script": "Tamil",
+      "approx_date": 1645,
+      "summary": "Nayak period temple records",
+      "verification_status": "needs_review",
+      "site_id": null
+    },
+    {
+      "record_id": 13,
+      "structure_id": null,
+      "language": "Sanskrit",
+      "script": "Devanagari",
+      "approx_date": 1063,
+      "summary": "Solanki period records at Patan",
+      "verification_status": "needs_review",
+      "site_id": 7
+    },
+    {
+      "record_id": 14,
+      "structure_id": null,
+      "language": "Sanskrit",
+      "script": "Devanagari",
+      "approx_date": 850,
+      "summary": "Records at Abhaneri",
+      "verification_status": "needs_review",
+      "site_id": 9
+    },
+    {
+      "record_id": 15,
+      "structure_id": null,
+      "language": "Sanskrit",
+      "script": "Devanagari",
+      "approx_date": 1400,
+      "summary": "Records on the baoli",
+      "verification_status": "needs_review",
+      "site_id": 10
+    }
+  ],
+  "publication": [
+    {
+      "publication_id": 1,
+      "title": "Rani-ki-Vav at Patan",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/922/"
+    },
+    {
+      "publication_id": 2,
+      "title": "Dholavira: A Harappan City",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/1645/"
+    },
+    {
+      "publication_id": 3,
+      "title": "Dholavira nomination dossier and water management description",
+      "publisher": "Archaeological Survey of India / UNESCO",
+      "url": "https://whc.unesco.org/document/185385#page=6"
+    },
+    {
+      "publication_id": 4,
+      "title": "Dholavira Site Management Plan, Volume II",
+      "publisher": "Archaeological Survey of India / UNESCO",
+      "url": "https://whc.unesco.org/document/184543#page=14"
+    },
+    {
+      "publication_id": 5,
+      "title": "Archaeological Ruins at Moenjodaro",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/138/"
+    },
+    {
+      "publication_id": 6,
+      "title": "Group of Monuments at Hampi",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/241/"
+    },
+    {
+      "publication_id": 7,
+      "title": "Chand Baori, Abhaneri",
+      "publisher": "Rajasthan Tourism",
+      "url": "https://www.tourism.rajasthan.gov.in/content/rajasthan-tourism/en/tourist-destinations/chand-baori.html"
+    },
+    {
+      "publication_id": 8,
+      "title": "Raniji ki Baori, Bundi",
+      "publisher": "Rajasthan Tourism",
+      "url": "https://www.tourism.rajasthan.gov.in/raniji-ki-baori.html"
+    },
+    {
+      "publication_id": 9,
+      "title": "Rani Ji Ki Baori",
+      "publisher": "Incredible India, Ministry of Tourism",
+      "url": "https://www.incredibleindia.gov.in/en/rajasthan/bundi/rani-ji-ki-baori"
+    },
+    {
+      "publication_id": 10,
+      "title": "Dabhai Kund in Bundi",
+      "publisher": "Incredible India, Ministry of Tourism",
+      "url": "https://www.incredibleindia.gov.in/en/rajasthan/bundi/dhabhai-kund"
+    },
+    {
+      "publication_id": 11,
+      "title": "Toorji ka Jhalra",
+      "publisher": "Incredible India, Ministry of Tourism",
+      "url": "https://www.incredibleindia.gov.in/en/rajasthan/jodhpur/toorji-ka-jhalra"
+    },
+    {
+      "publication_id": 12,
+      "title": "Heritage Bye-laws: Hadi Rani Kund",
+      "publisher": "National Monuments Authority",
+      "url": "https://www.nma.gov.in/showfile.php?lang=2&level=1&lid=2141&ls_id=1726&nma_type=0#page=9"
+    },
+    {
+      "publication_id": 13,
+      "title": "Neemrana Baori",
+      "publisher": "Incredible India, Ministry of Tourism",
+      "url": "https://www.incredibleindia.gov.in/en/rajasthan/alwar/neemrana-baori"
+    },
+    {
+      "publication_id": 14,
+      "title": "Sunitasthan heritage itinerary",
+      "publisher": "Rajasthan Tourism",
+      "url": "https://www.tourism.rajasthan.gov.in/travel-diaries/Sunitasthan.html"
+    },
+    {
+      "publication_id": 15,
+      "title": "Baolis and Heritage Water Bodies in Delhi",
+      "publisher": "Delhi Tourism",
+      "url": "https://delhitourism.gov.in/delhitourism/pdf/Baolis_%20HeritageWaterBodiesinDelhi.pdf#page=1"
+    },
+    {
+      "publication_id": 16,
+      "title": "Wetland Mitra Journal: Delhi baolis",
+      "publisher": "Delhi Department of Environment",
+      "url": "https://environment.delhi.gov.in/sites/default/files/environment/important-news/wetland_mitra_journal_2022_2.pdf#page=13"
+    },
+    {
+      "publication_id": 17,
+      "title": "Rajon ki Baoli",
+      "publisher": "Delhi Tourism",
+      "url": "https://delhitourism.gov.in/dt/unexplored_delhi/rajon_ki_baoli.html"
+    },
+    {
+      "publication_id": 18,
+      "title": "Hazrat Nizamuddin ki Baoli",
+      "publisher": "Delhi Tourism",
+      "url": "https://delhitourism.gov.in/dt/explore_the_city/hazrat_nizamuddin_ki_baoli.html"
+    },
+    {
+      "publication_id": 19,
+      "title": "Feroz Shah Kotla Fort",
+      "publisher": "Incredible India, Ministry of Tourism",
+      "url": "https://www.incredibleindia.gov.in/en/delhi/delhi/feroz-shah-kotla-fort"
+    },
+    {
+      "publication_id": 20,
+      "title": "Delhi Heritage Walk",
+      "publisher": "Delhi Tourism",
+      "url": "https://delhitourism.gov.in/heritage_Walk/karavan.html"
+    },
+    {
+      "publication_id": 21,
+      "title": "Agrasen Ki Baoli",
+      "publisher": "Incredible India, Ministry of Tourism",
+      "url": "https://www.incredibleindia.gov.in/en/delhi/delhi/agrasen-ki-baoli"
+    },
+    {
+      "publication_id": 22,
+      "title": "Adalaj Stepwell",
+      "publisher": "Incredible India, Ministry of Tourism",
+      "url": "https://www.incredibleindia.gov.in/en/gujarat/gandhinagar/adalaj-stepwell"
+    },
+    {
+      "publication_id": 23,
+      "title": "Archaeological Survey of Western India: The Adalaj Wav",
+      "publisher": "Archaeological Survey of India / IGNCA",
+      "url": "https://ignca.gov.in/Asi_data/21625.pdf#page=35"
+    },
+    {
+      "publication_id": 24,
+      "title": "Mata Bhavani Vav",
+      "publisher": "Ahmedabad Municipal Corporation",
+      "url": "https://heritage.ahmedabadcity.gov.in/details/103/heritage_site/en"
+    },
+    {
+      "publication_id": 25,
+      "title": "Champaner-Pavagadh Archaeological Park",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/1101/"
+    },
+    {
+      "publication_id": 26,
+      "title": "Stepwells of India: Jal Mandir",
+      "publisher": "Press Information Bureau, Government of India",
+      "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2022/jun/doc202262267001.pdf"
+    },
+    {
+      "publication_id": 27,
+      "title": "Adi Kadi Vav",
+      "publisher": "Gujarat Tourism",
+      "url": "https://gujarattourism.com/tripplanner/details/246"
+    },
+    {
+      "publication_id": 28,
+      "title": "Gujarat’s Archaeological Marvels: Uparkot",
+      "publisher": "Gujarat Tourism",
+      "url": "https://www.gujarattourism.com/content/dam/gujrattourism/images/articles/archeological_3.pdf#page=10"
+    },
+    {
+      "publication_id": 29,
+      "title": "Upper Lake and Lower Lake",
+      "publisher": "Incredible India, Ministry of Tourism",
+      "url": "https://www.prod.incredibleindia.gov.in/content/incredible-india-v2/en/destinations/bhopal/upper-lake-and-lower-lake.html"
+    },
+    {
+      "publication_id": 30,
+      "title": "Gadsisar Lake",
+      "publisher": "Incredible India, Ministry of Tourism",
+      "url": "https://www.prod.incredibleindia.gov.in/content/incredible-india-v2/en/destinations/jaisalmer/gadsisar-lake.html"
+    },
+    {
+      "publication_id": 31,
+      "title": "Agriculture: A Survey, irrigation in India",
+      "publisher": "Central Board of Secondary Education",
+      "url": "https://www.cbse.gov.in/cbsenew/ebooks/KTPI_Agriculture_old.pdf#page=4"
+    },
+    {
+      "publication_id": 32,
+      "title": "Irrigation and its possibilities",
+      "publisher": "Indira Gandhi National Centre for the Arts archive",
+      "url": "https://ignca.gov.in/Asi_data/7548.pdf#page=174"
+    },
+    {
+      "publication_id": 33,
+      "title": "Hauz Khas Reservoir",
+      "publisher": "Delhi Tourism",
+      "url": "https://delhitourism.gov.in/dt/explore_the_city/hauz_khas_reservoir.html"
+    },
+    {
+      "publication_id": 34,
+      "title": "Rani Ki Vav: Patan’s stepwell",
+      "publisher": "Gujarat Tourism",
+      "url": "https://www.gujarattourism.com/content/dam/gujrattourism/images/ebroucher/rani_ki_vav_stepwell_15.pdf#page=2"
+    },
+    {
+      "publication_id": 35,
+      "title": "Historic irrigation engineering",
+      "publisher": "Press Information Bureau, Government of India",
+      "url": "https://www.pib.gov.in/newsite/erelcontent.aspx?lang=2&reg=48&relid=45440"
+    },
+    {
+      "publication_id": 36,
+      "title": "Sun Temple of Modhera",
+      "publisher": "Incredible India, Ministry of Tourism",
+      "url": "https://www.incredibleindia.gov.in/en/gujarat/patan/sun-temple"
+    },
+    {
+      "publication_id": 37,
+      "title": "Sun Temple at Modhera",
+      "publisher": "Indira Gandhi National Centre for the Arts",
+      "url": "https://ignca.gov.in/sun-temple-at-modhera-gujarat/"
+    },
+    {
+      "publication_id": 38,
+      "title": "Kakatiya Rudreshwara (Ramappa) Temple",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/1570/"
+    },
+    {
+      "publication_id": 39,
+      "title": "Heritage Impact Assessment: Ramappa Temple",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/document/223748#page=11"
+    },
+    {
+      "publication_id": 40,
+      "title": "Decision 47 COM 8B.38",
+      "publisher": "UNESCO World Heritage Committee",
+      "url": "https://whc.unesco.org/en/decisions/8921/"
+    },
+    {
+      "publication_id": 41,
+      "title": "Fatehpur Sikri",
+      "publisher": "Ministry of Culture, Government of India",
+      "url": "https://culture.gov.in/fatehpur-sikri"
+    },
+    {
+      "publication_id": 42,
+      "title": "Fatehpur Sikri: The Great Step-well",
+      "publisher": "IGNCA archaeological archive",
+      "url": "https://ignca.gov.in/Asi_data/19333.pdf#page=142"
+    },
+    {
+      "publication_id": 43,
+      "title": "Fatehpur Sikri: palace waterworks",
+      "publisher": "IGNCA archaeological archive",
+      "url": "https://ignca.gov.in/Asi_data/9546.pdf#page=151"
+    },
+    {
+      "publication_id": 44,
+      "title": "Fatehpur Sikri: architecture and public works",
+      "publisher": "IGNCA archaeological archive",
+      "url": "https://ignca.gov.in/Asi_data/79132.pdf#page=59"
+    },
+    {
+      "publication_id": 45,
+      "title": "Shahjahanabad in the seventeenth century",
+      "publisher": "Shahjahanabad Redevelopment Corporation",
+      "url": "https://srdc.delhi.gov.in/en/srdc/1600-1700"
+    },
+    {
+      "publication_id": 46,
+      "title": "Bhoj Wetland information sheet, site 1206",
+      "publisher": "Ramsar Sites Information Service",
+      "url": "https://rsis.ramsar.org/RISapp/files/RISrep/IN1206RIS.pdf#page=1"
+    },
+    {
+      "publication_id": 47,
+      "title": "Bhoj Wetland conservation and management",
+      "publisher": "Ministry of Environment, Forest and Climate Change",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2041456&lang=2&reg=48"
+    },
+    {
+      "publication_id": 48,
+      "title": "Archaeological remains of a Harappa Port-Town, Lothal",
+      "publisher": "India’s UNESCO World Heritage Tentative List submission",
+      "url": "https://whc.unesco.org/en/tentativelists/5918/"
+    },
+    {
+      "publication_id": 49,
+      "title": "Sabarmati and its connection with the Harappan port Lothal and the Nal corridor",
+      "publisher": "Journal of Archaeological Science",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S0305440324001146"
+    },
+    {
+      "publication_id": 50,
+      "title": "The Indus Valley tradition at Harappa: urban settlement and subsistence",
+      "publisher": "Harappa Archaeological Research Project / Jonathan Mark Kenoyer",
+      "url": "https://www.harappa.com/sites/default/files/pdf/Harappa1986-90_04_Kenoyer-UrbanProcess.pdf#page=8"
+    },
+    {
+      "publication_id": 51,
+      "title": "Excavations at Kalibangan: The Early Harappans",
+      "publisher": "Archaeological Survey of India",
+      "url": "https://asi.nic.in/admin/publications/ePublicationReportsDetails/download/40#page=71"
+    },
+    {
+      "publication_id": 52,
+      "title": "Excavations at Kalibangan: Drain catalogue",
+      "publisher": "Archaeological Survey of India",
+      "url": "https://asi.nic.in/admin/publications/ePublicationReportsDetails/download/40#page=109"
+    },
+    {
+      "publication_id": 53,
+      "title": "Archaeological Survey of India excavations at Rakhigarhi",
+      "publisher": "Ministry of Culture, Government of India",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2276489&lang=1&reg=48"
+    },
+    {
+      "publication_id": 54,
+      "title": "Monuments of the Delhi Sultans: Hauz-i-Alai",
+      "publisher": "Indira Gandhi National Centre for the Arts archive",
+      "url": "https://ignca.gov.in/Asi_data/37526.pdf#page=74"
+    },
+    {
+      "publication_id": 55,
+      "title": "Teppakulam",
+      "publisher": "Madurai District, Government of Tamil Nadu",
+      "url": "https://madurai.nic.in/tourist-place/teppakulam/"
+    },
+    {
+      "publication_id": 56,
+      "title": "Gangaikonda Cholapuram",
+      "publisher": "Ariyalur District, Government of Tamil Nadu",
+      "url": "https://ariyalur.nic.in/tourist-place/gangaikonda-cholapuram/"
+    },
+    {
+      "publication_id": 57,
+      "title": "Great Living Chola Temples",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/250/"
+    },
+    {
+      "publication_id": 58,
+      "title": "Veeranam Lake",
+      "publisher": "Cuddalore District, Government of Tamil Nadu",
+      "url": "https://cuddalore.nic.in/tourist-place/veeranam-lake/"
+    },
+    {
+      "publication_id": 59,
+      "title": "Veeranam Lake: Wetlands Brief Documents",
+      "publisher": "Tamil Nadu State Wetland Authority / SACON",
+      "url": "https://www.tnswa.org/pdf/141%20Wetlands%20Brief%20Documents%20Final%20Report%20SACON.pdf#page=133"
+    },
+    {
+      "publication_id": 60,
+      "title": "Nahargarh Eco-Sensitive Zone Tourism Master Plan: Panna Meena ka Kund",
+      "publisher": "Government of Rajasthan",
+      "url": "https://www.tourism.rajasthan.gov.in/content/dam/environment/Env/PDF_Files_II/Final%20Report%20Tourism%20Matserplan%20Nahargarh%20ESZ%2003-07-2023.pdf#page=254"
+    },
+    {
+      "publication_id": 61,
+      "title": "Nahargarh Eco-Sensitive Zone Tourism Master Plan: Maota Lake",
+      "publisher": "Government of Rajasthan",
+      "url": "https://www.tourism.rajasthan.gov.in/content/dam/environment/Env/PDF_Files_II/Final%20Report%20Tourism%20Matserplan%20Nahargarh%20ESZ%2003-07-2023.pdf#page=62"
+    },
+    {
+      "publication_id": 62,
+      "title": "Bundi and its monuments",
+      "publisher": "Rajasthan Tourism",
+      "url": "https://www.tourism.rajasthan.gov.in/bundi.html"
+    },
+    {
+      "publication_id": 63,
+      "title": "Humayun’s Tomb, Delhi",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/232"
+    },
+    {
+      "publication_id": 64,
+      "title": "Purana Quila",
+      "publisher": "Delhi Tourism",
+      "url": "https://delhitourism.gov.in/tourist_place/purana_quila.html"
+    },
+    {
+      "publication_id": 65,
+      "title": "Red Fort Complex",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/231"
+    },
+    {
+      "publication_id": 66,
+      "title": "Delhi Circle register of centrally protected monuments",
+      "publisher": "Archaeological Survey of India",
+      "url": "https://asi.nic.in/admin/whatsnew/download/483#page=2"
+    },
+    {
+      "publication_id": 67,
+      "title": "Delhi Tourism city itinerary: Agrasen ki Baoli",
+      "publisher": "Delhi Tourism",
+      "url": "https://www.delhitourism.gov.in/itinerary/one_day_itinerary.html"
+    },
+    {
+      "publication_id": 68,
+      "title": "Bhoj Wetland profile, Ramsar wetlands inventory",
+      "publisher": "Wetlands of India Portal",
+      "url": "https://indianwetlands.in/wp-content/uploads/library/1738904598.pdf#page=76"
+    },
+    {
+      "publication_id": 69,
+      "title": "Dausa industrial and district profile, Bhandarej Baodi",
+      "publisher": "District Industries Centre, Government of Rajasthan",
+      "url": "https://environment.rajasthan.gov.in/content/dam/industries/CI/pdf/2018-19/IPS_DAUSA_2018-19.pdf#page=20"
+    },
+    {
+      "publication_id": 70,
+      "title": "Centrally protected monuments in Rajasthan",
+      "publisher": "Archaeological Survey of India",
+      "url": "https://asi.nic.in/pdf/CPM_List.pdf#page=86"
+    },
+    {
+      "publication_id": 71,
+      "title": "Indian Archaeology 1984–85: A Review, Royal Enclosure STR-4",
+      "publisher": "Archaeological Survey of India",
+      "url": "https://nmma.nic.in/nmma/NAS1/nmma_doc/IAR/Indian%20Archaeology%201984-85%20A%20Review.pdf#page=35"
+    },
+    {
+      "publication_id": 72,
+      "title": "Periodic Reporting Cycle 3: Group of Monuments at Hampi",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/document/217892#page=3"
+    },
+    {
+      "publication_id": 73,
+      "title": "District Census Handbook: Bhopal, Physical Features",
+      "publisher": "Census of India",
+      "url": "https://censusindia.gov.in/nada/index.php/catalog/686/download/2392/DH_2011_2327_PART_A_DCHB_BHOPAL.pdf#page=26"
+    },
+    {
+      "publication_id": 74,
+      "title": "Bhoj Wetland case study, R8174 final report",
+      "publisher": "A. Wanganeo / UK research archive",
+      "url": "https://assets.publishing.service.gov.uk/media/57a08c66ed915d3cfd00137c/R8174Wanganeofinal.pdf#page=6"
+    },
+    {
+      "publication_id": 75,
+      "title": "Hauz Khas Complex",
+      "publisher": "Indian National Trust for Art and Cultural Heritage",
+      "url": "https://artsandculture.google.com/story/hauz-khascomplex-indian-national-trust-for-art-and-cultural-heritage/1AVRRTKIvRMA8A"
+    },
+    {
+      "publication_id": 76,
+      "title": "Dholavira labelled site plan, January 2020",
+      "publisher": "Archaeological Survey of India / UNESCO",
+      "url": "https://whc.unesco.org/document/189006"
+    },
+    {
+      "publication_id": 77,
+      "title": "Excavations at Rakhigarhi 1997–98 to 1999–2000, Chapter 5",
+      "publisher": "Amarendra Nath / Archaeological Survey of India",
+      "url": "https://www.rarebooksocietyofindia.org/book_archive/196174216674_10153813006761675.pdf#page=111"
+    }
+  ],
+  "structure_evidence": [
+    {
+      "evidence_id": 1,
+      "structure_id": 1,
+      "publication_id": 5,
+      "topic": "Setting",
+      "observation": "The brick ruins of Mohenjo-daro are part of a major surviving Indus settlement.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 2,
+      "structure_id": 1,
+      "publication_id": 5,
+      "topic": "Town planning",
+      "observation": "The settlement includes a raised area and a lower town with planned streets.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 3,
+      "structure_id": 2,
+      "publication_id": 5,
+      "topic": "Urban planning",
+      "observation": "The urban heritage account identifies a developed system for sanitation and drainage.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 4,
+      "structure_id": 3,
+      "publication_id": 2,
+      "topic": "Setting",
+      "observation": "The Harappan settlement lies on Khadir island.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 5,
+      "structure_id": 3,
+      "publication_id": 2,
+      "topic": "System",
+      "observation": "Water reservoirs form a distinct part of the city’s surviving infrastructure.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 6,
+      "structure_id": 3,
+      "publication_id": 3,
+      "topic": "Water collection",
+      "observation": "The nominated property includes a network that harnessed seasonal surface flow.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 7,
+      "structure_id": 3,
+      "publication_id": 4,
+      "topic": "Conservation",
+      "observation": "The site management plan documents the significance of the hydraulic remains.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 8,
+      "structure_id": 5,
+      "publication_id": 1,
+      "topic": "Setting",
+      "observation": "The monument stands near the Saraswati River in Patan, Gujarat. UNESCO dates its initial construction to the eleventh century CE.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 10,
+      "structure_id": 5,
+      "publication_id": 1,
+      "topic": "Access",
+      "observation": "The stair corridor descends through seven levels. The principal axis runs east to west. Four successive pavilions are integrated into the descent. The well shaft is at the western end of the complex.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 14,
+      "structure_id": 5,
+      "publication_id": 1,
+      "topic": "Iconography",
+      "observation": "Religious, mythological and secular subjects appear in the carved panels. Silting following changes in the river bed ended its original well function. Later structural repairs can be distinguished from historic carvings by their smooth surfaces. The property is administered as a nationally protected monument.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 18,
+      "structure_id": 7,
+      "publication_id": 7,
+      "topic": "Chronology",
+      "observation": "Rajasthan Tourism places the construction in the ninth century. The tourism account credits Chanda of the Nikumbha dynasty.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 20,
+      "structure_id": 7,
+      "publication_id": 7,
+      "topic": "Access",
+      "observation": "Stair flights approach the water on three faces. A three-storey pavilion occupies the remaining side. The stepwell gets progressively narrower toward the base.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 23,
+      "structure_id": 7,
+      "publication_id": 7,
+      "topic": "Use",
+      "observation": "The stepwell conserved water and provided relief during intense heat. The Harshat Mata temple adjoins the stepwell.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 25,
+      "structure_id": 8,
+      "publication_id": 21,
+      "topic": "Location",
+      "observation": "The baoli lies close to Hailey Road in central Delhi. The tourism description gives an approximate length of 60 metres and width of 15 metres.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 27,
+      "structure_id": 8,
+      "publication_id": 21,
+      "topic": "Access",
+      "observation": "The baoli has a flight of 108 steps. Arched niches line both sides of its three levels.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 29,
+      "structure_id": 9,
+      "publication_id": 22,
+      "topic": "Alternate name",
+      "observation": "The monument is also known as Adalaj ni Vav.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 30,
+      "structure_id": 9,
+      "publication_id": 22,
+      "topic": "Use",
+      "observation": "The monument is associated with serving water and shelter along a travel route.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 31,
+      "structure_id": 9,
+      "publication_id": 23,
+      "topic": "Comparison",
+      "observation": "The early survey compares the plan with the stepwell of Bai Harir.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 32,
+      "structure_id": 9,
+      "publication_id": 23,
+      "topic": "Decorative detail",
+      "observation": "The survey identifies a frieze representing the nine grahas near the well.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 33,
+      "structure_id": 10,
+      "publication_id": 23,
+      "topic": "Comparative form",
+      "observation": "The survey describes Adalaj and Bai Harir as closely related in plan and dimensions.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 34,
+      "structure_id": 14,
+      "publication_id": 6,
+      "topic": "Context",
+      "observation": "The stepped tank belongs to the network of water structures documented at Hampi.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 35,
+      "structure_id": 15,
+      "publication_id": 6,
+      "topic": "Context",
+      "observation": "Hampi’s urban, royal and sacred landscape includes hydraulic remains.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 36,
+      "structure_id": 5,
+      "publication_id": 34,
+      "topic": "Patron",
+      "observation": "The Gujarat Tourism brochure credits the commission to Rani Udayamati.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 37,
+      "structure_id": 11,
+      "publication_id": 31,
+      "topic": "Identity",
+      "observation": "Kallanai is the Tamil name of the Grand Anicut. The educational survey associates it with the Chola king Karikala.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 39,
+      "structure_id": 11,
+      "publication_id": 31,
+      "topic": "River",
+      "observation": "The work crosses the Kaveri and diverts water into several streams. The diversion supports agricultural irrigation in the delta.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 41,
+      "structure_id": 11,
+      "publication_id": 35,
+      "topic": "Historical context",
+      "observation": "The government account places the monument within a longer South Indian tradition of irrigation works.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 42,
+      "structure_id": 17,
+      "publication_id": 33,
+      "topic": "Patron",
+      "observation": "Delhi Tourism attributes the original reservoir to Alauddin Khalji.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 43,
+      "structure_id": 17,
+      "publication_id": 33,
+      "topic": "Purpose",
+      "observation": "The reservoir supplied nearby Siri Fort.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 44,
+      "structure_id": 17,
+      "publication_id": 33,
+      "topic": "Date discrepancy",
+      "observation": "The heritage page gives 1284 while the supplied workbook records 1295; the atlas treats the date as uncertain.",
+      "status": "contested"
+    },
+    {
+      "evidence_id": 45,
+      "structure_id": 19,
+      "publication_id": 32,
+      "topic": "Chronology",
+      "observation": "The archive account places Cotton’s work in 1836–38. The account describes a masonry bar and sluices. Sediment near the head of the channel had affected the amount of flow drawn into the Cauvery branch.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 48,
+      "structure_id": 20,
+      "publication_id": 3,
+      "topic": "Location",
+      "observation": "The eastern reservoir is one of the identified components of the settlement’s hydraulic system.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 49,
+      "structure_id": 20,
+      "publication_id": 2,
+      "topic": "Context",
+      "observation": "It belongs to the water-management works within the Harappan site at Khadir.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 50,
+      "structure_id": 21,
+      "publication_id": 3,
+      "topic": "Layout",
+      "observation": "The nomination dossier identifies a series of reservoirs on the southern side.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 51,
+      "structure_id": 21,
+      "publication_id": 2,
+      "topic": "Context",
+      "observation": "Reservoirs formed part of the fortified settlement’s water-management strategy.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 52,
+      "structure_id": 22,
+      "publication_id": 3,
+      "topic": "Catchment",
+      "observation": "Surface flow from the Castle was collected as part of the hydraulic network.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 53,
+      "structure_id": 22,
+      "publication_id": 3,
+      "topic": "Function",
+      "observation": "The Castle runoff was harnessed rather than allowed to leave the settlement unchecked.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 54,
+      "structure_id": 23,
+      "publication_id": 3,
+      "topic": "Conveyance",
+      "observation": "Underground channels captured and redirected surface runoff.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 55,
+      "structure_id": 23,
+      "publication_id": 3,
+      "topic": "Outlet",
+      "observation": "The runoff was directed toward open areas in the southwest of the Bailey.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 56,
+      "structure_id": 24,
+      "publication_id": 6,
+      "topic": "Setting",
+      "observation": "The bath is a secular building among the remains of the Vijayanagara capital.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 57,
+      "structure_id": 24,
+      "publication_id": 6,
+      "topic": "Architecture",
+      "observation": "UNESCO describes the bath as an example of the incorporation of Indo-Islamic architectural forms at Hampi.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 58,
+      "structure_id": 25,
+      "publication_id": 26,
+      "topic": "Identity",
+      "observation": "The Ministry of Jal Shakti illustrates this site in its overview of Indian stepwells.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 59,
+      "structure_id": 25,
+      "publication_id": 26,
+      "topic": "Access",
+      "observation": "Multiple stair flights lead down to the rectangular water court.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 60,
+      "structure_id": 25,
+      "publication_id": 26,
+      "topic": "Setting",
+      "observation": "A raised architectural frontage looks over the stepped basin.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 61,
+      "structure_id": 26,
+      "publication_id": 8,
+      "topic": "Setting",
+      "observation": "The structure is one of a substantial group of baoris in Bundi.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 62,
+      "structure_id": 26,
+      "publication_id": 9,
+      "topic": "Patron",
+      "observation": "Rani Nathavati Ji Solanki commissioned the stepwell.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 63,
+      "structure_id": 26,
+      "publication_id": 9,
+      "topic": "Depth",
+      "observation": "The tourism account gives its depth as approximately 46 metres.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 64,
+      "structure_id": 26,
+      "publication_id": 9,
+      "topic": "Access",
+      "observation": "A staircase descends to the water tank.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 65,
+      "structure_id": 26,
+      "publication_id": 9,
+      "topic": "Decoration",
+      "observation": "Carvings and sculptural ornament are prominent features.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 66,
+      "structure_id": 26,
+      "publication_id": 9,
+      "topic": "Use",
+      "observation": "The tank formerly supplied water to local residents.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 67,
+      "structure_id": 27,
+      "publication_id": 10,
+      "topic": "Type",
+      "observation": "The kund is a historic stepped water structure in Bundi.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 68,
+      "structure_id": 27,
+      "publication_id": 10,
+      "topic": "Decoration",
+      "observation": "The architectural detailing is one of the site's notable characteristics.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 69,
+      "structure_id": 27,
+      "publication_id": 10,
+      "topic": "Use",
+      "observation": "The structure served local water needs as well as community gatherings.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 70,
+      "structure_id": 27,
+      "publication_id": 10,
+      "topic": "Setting",
+      "observation": "The visitor account groups Dabhai Kund with the nearby Raniji ki Baori.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 71,
+      "structure_id": 28,
+      "publication_id": 12,
+      "topic": "Alternate name",
+      "observation": "The protected stepwell is also called Hadi Rani ki Baori.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 72,
+      "structure_id": 28,
+      "publication_id": 12,
+      "topic": "Chronology",
+      "observation": "The heritage document records a traditional dating to the twelfth or thirteenth century.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 73,
+      "structure_id": 28,
+      "publication_id": 12,
+      "topic": "Attribution",
+      "observation": "The heritage document describes an attribution to local Rajput rulers.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 74,
+      "structure_id": 28,
+      "publication_id": 12,
+      "topic": "Local memory",
+      "observation": "Its name is associated with the remembered figure of Hadi Rani.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 75,
+      "structure_id": 28,
+      "publication_id": 12,
+      "topic": "Protection",
+      "observation": "The National Monuments Authority documents the protected boundary.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 76,
+      "structure_id": 29,
+      "publication_id": 13,
+      "topic": "Setting",
+      "observation": "The subterranean stepwell sits near Neemrana Fort.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 77,
+      "structure_id": 29,
+      "publication_id": 13,
+      "topic": "Form",
+      "observation": "The large stepped structure was built below ground level.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 78,
+      "structure_id": 29,
+      "publication_id": 13,
+      "topic": "Function",
+      "observation": "It is identified as a traditional water-harvesting structure.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 79,
+      "structure_id": 30,
+      "publication_id": 14,
+      "topic": "Access",
+      "observation": "Rajasthan Tourism describes a descent of about 150 steps.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 80,
+      "structure_id": 30,
+      "publication_id": 14,
+      "topic": "Setting",
+      "observation": "The baori and Bhadrawati Palace are heritage landmarks in the village.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 81,
+      "structure_id": 31,
+      "publication_id": 11,
+      "topic": "Chronology",
+      "observation": "The tourism account dates the stepwell approximately to the 1740s.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 82,
+      "structure_id": 31,
+      "publication_id": 11,
+      "topic": "Political context",
+      "observation": "It is associated with the reign of Abhay Singh of Marwar.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 83,
+      "structure_id": 31,
+      "publication_id": 11,
+      "topic": "Use",
+      "observation": "The stepwell supplied water in the desert city.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 84,
+      "structure_id": 31,
+      "publication_id": 11,
+      "topic": "Community",
+      "observation": "The account describes the stepwell as a place of social gathering as well as a water source.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 85,
+      "structure_id": 32,
+      "publication_id": 17,
+      "topic": "Alternate name",
+      "observation": "The structure is also called Rajon ki Bain.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 86,
+      "structure_id": 32,
+      "publication_id": 17,
+      "topic": "Use",
+      "observation": "The stepwell was used as a reservoir and a retreat during hot weather.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 87,
+      "structure_id": 32,
+      "publication_id": 15,
+      "topic": "Architecture",
+      "observation": "The Delhi Tourism guide describes a three-storey stepped well.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 88,
+      "structure_id": 32,
+      "publication_id": 15,
+      "topic": "Chronology",
+      "observation": "The guide associates it with the Lodi period.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 89,
+      "structure_id": 33,
+      "publication_id": 16,
+      "topic": "Attribution",
+      "observation": "The journal attributes the construction to Iltutmish.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 90,
+      "structure_id": 33,
+      "publication_id": 16,
+      "topic": "Name",
+      "observation": "The name refers to the sulphur associated with its water.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 91,
+      "structure_id": 33,
+      "publication_id": 16,
+      "topic": "Material",
+      "observation": "The journal describes a structure of brick and lime.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 92,
+      "structure_id": 33,
+      "publication_id": 16,
+      "topic": "Water source",
+      "observation": "The account identifies a sulphur spring.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 93,
+      "structure_id": 33,
+      "publication_id": 20,
+      "topic": "Setting",
+      "observation": "It is a documented stop on the Mehrauli heritage walk.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 94,
+      "structure_id": 34,
+      "publication_id": 20,
+      "topic": "Identity",
+      "observation": "The Delhi heritage walk documents the Hauz-e-Shamshi water site in Mehrauli.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 95,
+      "structure_id": 34,
+      "publication_id": 20,
+      "topic": "Context",
+      "observation": "It appears alongside other hydraulic and architectural monuments on the route.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 96,
+      "structure_id": 35,
+      "publication_id": 20,
+      "topic": "Identity",
+      "observation": "The jharna is identified on the heritage walk as a Mughal-period water feature.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 97,
+      "structure_id": 36,
+      "publication_id": 18,
+      "topic": "Survival",
+      "observation": "Delhi Tourism identifies it as one of the oldest surviving baolis in Delhi.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 98,
+      "structure_id": 36,
+      "publication_id": 16,
+      "topic": "Setting",
+      "observation": "It is adjacent to the dargah of Nizamuddin Auliya.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 99,
+      "structure_id": 36,
+      "publication_id": 16,
+      "topic": "Layout",
+      "observation": "Walls enclose three sides and steps descend on the fourth.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 100,
+      "structure_id": 36,
+      "publication_id": 16,
+      "topic": "Attribution",
+      "observation": "The account associates the well’s construction with Nizamuddin Auliya.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 101,
+      "structure_id": 36,
+      "publication_id": 16,
+      "topic": "Alternate name",
+      "observation": "The journal records the name Chashma Dilkusha.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 102,
+      "structure_id": 37,
+      "publication_id": 16,
+      "topic": "Setting",
+      "observation": "The baoli lies in the sarai near Humayun’s Tomb.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 103,
+      "structure_id": 37,
+      "publication_id": 16,
+      "topic": "Layout",
+      "observation": "The journal describes its plan as L-shaped.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 104,
+      "structure_id": 37,
+      "publication_id": 16,
+      "topic": "Conservation",
+      "observation": "The journal describes revival work after a period when the well was lost from view.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 105,
+      "structure_id": 37,
+      "publication_id": 16,
+      "topic": "Use",
+      "observation": "The account associates the well with the water needs of the sarai occupants.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 106,
+      "structure_id": 38,
+      "publication_id": 16,
+      "topic": "Material",
+      "observation": "The stepped well is described as sandstone.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 107,
+      "structure_id": 38,
+      "publication_id": 16,
+      "topic": "Depth",
+      "observation": "The journal reports a depth of approximately 22 metres.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 108,
+      "structure_id": 38,
+      "publication_id": 16,
+      "topic": "Access",
+      "observation": "The account describes 89 steps with eight landings.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 109,
+      "structure_id": 38,
+      "publication_id": 16,
+      "topic": "Detail",
+      "observation": "Recessed niches line the walls along the descent.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 110,
+      "structure_id": 38,
+      "publication_id": 16,
+      "topic": "Use",
+      "observation": "The well may have provided water to residents of the fort.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 111,
+      "structure_id": 39,
+      "publication_id": 19,
+      "topic": "Layout",
+      "observation": "The well is unusual among Delhi baolis for its circular plan.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 112,
+      "structure_id": 39,
+      "publication_id": 19,
+      "topic": "Hydraulics",
+      "observation": "The well and tank form a combined structure.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 113,
+      "structure_id": 39,
+      "publication_id": 19,
+      "topic": "Location",
+      "observation": "The baoli is northwest of the Ashokan pillar.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 114,
+      "structure_id": 39,
+      "publication_id": 20,
+      "topic": "Setting",
+      "observation": "It survives within the remains of the fourteenth-century fort.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 115,
+      "structure_id": 40,
+      "publication_id": 15,
+      "topic": "Identity",
+      "observation": "The government inventory records a baoli at Lal Qila.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 116,
+      "structure_id": 40,
+      "publication_id": 15,
+      "topic": "Setting",
+      "observation": "The inventory lists the monument at Netaji Subhash Road in Chandni Chowk.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 117,
+      "structure_id": 41,
+      "publication_id": 24,
+      "topic": "Identity",
+      "observation": "Ahmedabad’s heritage catalogue documents the site as a stepwell.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 118,
+      "structure_id": 41,
+      "publication_id": 24,
+      "topic": "Regional tradition",
+      "observation": "The catalogue connects Gujarat’s history of water harvesting with investment in wells, tanks and lakes.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 119,
+      "structure_id": 42,
+      "publication_id": 25,
+      "topic": "Setting",
+      "observation": "Water-retaining structures survive within the archaeological park.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 120,
+      "structure_id": 42,
+      "publication_id": 25,
+      "topic": "Landscape",
+      "observation": "The park includes remains of fortifications, palaces and residential precincts alongside water infrastructure.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 121,
+      "structure_id": 42,
+      "publication_id": 25,
+      "topic": "Conservation",
+      "observation": "The water installations are part of a multi-area protected cultural landscape.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 122,
+      "structure_id": 43,
+      "publication_id": 27,
+      "topic": "Chronology",
+      "observation": "The tourism account dates the stepwell to the fifteenth century.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 123,
+      "structure_id": 43,
+      "publication_id": 27,
+      "topic": "Fabric",
+      "observation": "The structure is excavated directly into hard rock.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 124,
+      "structure_id": 43,
+      "publication_id": 27,
+      "topic": "Access",
+      "observation": "The account describes 120 stairs through a narrow cut in the rock.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 125,
+      "structure_id": 43,
+      "publication_id": 27,
+      "topic": "Plan",
+      "observation": "The descent meets a deep shaft.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 126,
+      "structure_id": 43,
+      "publication_id": 27,
+      "topic": "Oral tradition",
+      "observation": "Different legends explain the names Adi and Kadi.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 127,
+      "structure_id": 44,
+      "publication_id": 28,
+      "topic": "Chronology",
+      "observation": "Gujarat Tourism places the stepwell in the early eleventh century or earlier.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 128,
+      "structure_id": 44,
+      "publication_id": 28,
+      "topic": "Fabric",
+      "observation": "The well has both built portions and portions cut into soft rock.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 129,
+      "structure_id": 44,
+      "publication_id": 28,
+      "topic": "Access",
+      "observation": "A staircase wraps around the well shaft.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 130,
+      "structure_id": 44,
+      "publication_id": 28,
+      "topic": "Depth",
+      "observation": "The tourism account gives a depth of roughly 170 feet.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 131,
+      "structure_id": 44,
+      "publication_id": 28,
+      "topic": "Use",
+      "observation": "The well is associated with maintaining a water supply during sieges.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 132,
+      "structure_id": 45,
+      "publication_id": 29,
+      "topic": "Alternate name",
+      "observation": "The Upper Lake is also called Bhojtal and Bada Talaab. The tourism description dates the artificial lake to the eleventh century. The Upper and Lower Lakes together form the Bhoj Wetlands.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 135,
+      "structure_id": 46,
+      "publication_id": 30,
+      "topic": "Setting",
+      "observation": "The reservoir lies outside the historic city walls.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 136,
+      "structure_id": 46,
+      "publication_id": 30,
+      "topic": "Function",
+      "observation": "It once supplied the arid city’s water.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 137,
+      "structure_id": 46,
+      "publication_id": 30,
+      "topic": "Chronology",
+      "observation": "The tourism account dates its construction to about 1400 CE.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 138,
+      "structure_id": 46,
+      "publication_id": 30,
+      "topic": "Attribution",
+      "observation": "The account associates the reservoir with Maharwal Gadsi Singh.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 139,
+      "structure_id": 47,
+      "publication_id": 32,
+      "topic": "Chronology",
+      "observation": "The archive account places the subsequent remodelling in 1843–45.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 140,
+      "structure_id": 47,
+      "publication_id": 32,
+      "topic": "Engineering context",
+      "observation": "The remodelling followed difficulties with the sizing of earlier sluices.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 141,
+      "structure_id": 47,
+      "publication_id": 32,
+      "topic": "Function",
+      "observation": "The works formed part of the development of irrigation in the Cauvery delta.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 142,
+      "structure_id": 48,
+      "publication_id": 38,
+      "topic": "Fabric",
+      "observation": "The reservoir is an artificial water body built by the Kakatiyas.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 143,
+      "structure_id": 48,
+      "publication_id": 38,
+      "topic": "Setting",
+      "observation": "The lake is close to the Rudreshwara temple in a landscape of forest and agricultural land.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 144,
+      "structure_id": 48,
+      "publication_id": 39,
+      "topic": "Distribution",
+      "observation": "The lake fed canals which supplied fields in the surrounding region.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 145,
+      "structure_id": 48,
+      "publication_id": 40,
+      "topic": "Conservation",
+      "observation": "The World Heritage Committee called for consideration of the lake and canals as part of the wider heritage context.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 146,
+      "structure_id": 49,
+      "publication_id": 39,
+      "topic": "Function",
+      "observation": "The canals carried water from the reservoir to fields and settlements.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 147,
+      "structure_id": 49,
+      "publication_id": 40,
+      "topic": "Heritage context",
+      "observation": "The canals are part of the historical irrigation system discussed by the World Heritage Committee.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 148,
+      "structure_id": 50,
+      "publication_id": 42,
+      "topic": "Identity",
+      "observation": "The archaeological archive identifies a Great Step-well at Fatehpur Sikri.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 149,
+      "structure_id": 50,
+      "publication_id": 41,
+      "topic": "Context",
+      "observation": "The stepwell lies within the monumental landscape of Akbar’s former Mughal capital.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 150,
+      "structure_id": 51,
+      "publication_id": 43,
+      "topic": "Feed",
+      "observation": "The palace tank was fed from the waterworks near the Elephant Gate.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 151,
+      "structure_id": 51,
+      "publication_id": 43,
+      "topic": "Overflow",
+      "observation": "An overflow channel connected it with a tank behind the Diwan-i-Khas.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 152,
+      "structure_id": 52,
+      "publication_id": 44,
+      "topic": "Identity",
+      "observation": "The account identifies an underground reservoir, referred to as a birka, associated with the Jami Masjid.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 153,
+      "structure_id": 53,
+      "publication_id": 45,
+      "topic": "Chronology",
+      "observation": "The government history places the stepwell in the time of Shah Jahan.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 154,
+      "structure_id": 53,
+      "publication_id": 45,
+      "topic": "Name",
+      "observation": "The name combines a word for salty with the term for a stepwell.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 155,
+      "structure_id": 53,
+      "publication_id": 45,
+      "topic": "Use",
+      "observation": "The historical account records use for bathing and animals.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 156,
+      "structure_id": 6,
+      "publication_id": 36,
+      "topic": "Alternate name",
+      "observation": "The stepped reservoir is also known as Ramakund.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 157,
+      "structure_id": 6,
+      "publication_id": 36,
+      "topic": "Geometry",
+      "observation": "The tank has a rectangular plan with geometric steps.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 158,
+      "structure_id": 6,
+      "publication_id": 36,
+      "topic": "Shrines",
+      "observation": "The tourism account records 108 small shrines in the stepped tank.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 159,
+      "structure_id": 6,
+      "publication_id": 37,
+      "topic": "Iconography",
+      "observation": "The shrines include imagery associated with several Hindu deities.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 160,
+      "structure_id": 4,
+      "publication_id": 48,
+      "topic": "Overview",
+      "observation": "The large basin beside Lothal’s Harappan settlement has channels described as an inlet and an outlet. India’s UNESCO tentative-list submission interprets it as a tidal dockyard.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 161,
+      "structure_id": 4,
+      "publication_id": 49,
+      "topic": "Interpretation",
+      "observation": "The 2024 survey of former river channels supports the dockyard interpretation. The study notes that other scholars proposed water storage and that the debate remains open.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 162,
+      "structure_id": 12,
+      "publication_id": 58,
+      "topic": "Overview",
+      "observation": "Veeranam is a historic artificial lake near Kattumannarkoil. Cuddalore district dates it to the tenth century and credits Rajaditya Chola.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 163,
+      "structure_id": 12,
+      "publication_id": 59,
+      "topic": "Water supply",
+      "observation": "The Vadavaru River links the lake to the Kollidam system. The wetland brief also identifies the lake’s role in Chennai’s water supply.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 164,
+      "structure_id": 13,
+      "publication_id": 56,
+      "topic": "Overview",
+      "observation": "Chola Gangam is the lake the district history associates with Rajendra I and the establishment of his capital at Gangaikonda Cholapuram.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 165,
+      "structure_id": 16,
+      "publication_id": 55,
+      "topic": "Overview",
+      "observation": "Mariamman Teppakulam is a large square tank in eastern Madurai. The district account attributes it to King Thirumalai Nayak and records its use during the annual float festival.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 166,
+      "structure_id": 16,
+      "publication_id": 55,
+      "topic": "Scale and location",
+      "observation": "The district describes the tank site as covering almost 16 acres and places it about four kilometres east of the Meenakshi Temple.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 167,
+      "structure_id": 18,
+      "publication_id": 54,
+      "topic": "Overview",
+      "observation": "A historical account identifies Firuz Shah as the restorer of the earlier Siri reservoir and records the addition of a madrasa beside the tank.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 168,
+      "structure_id": 45,
+      "publication_id": 46,
+      "topic": "Overview",
+      "observation": "Bhojtal is Bhopal’s eleventh-century Upper Lake. It was formed by constructing an earth embankment across the Kolans River, and it now forms the Bhoj Wetland with the adjoining Lower Lake.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 169,
+      "structure_id": 45,
+      "publication_id": 46,
+      "topic": "Catchment",
+      "observation": "The Ramsar information sheet reports a catchment of approximately 361 square kilometres for the Upper Lake.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 170,
+      "structure_id": 45,
+      "publication_id": 29,
+      "topic": "Patronage",
+      "observation": "The Ministry of Tourism attributes the lake to Raja Bhoj of the Paramara dynasty. The sources used here identify the century rather than a precise construction year.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 171,
+      "structure_id": 45,
+      "publication_id": 47,
+      "topic": "Conservation",
+      "observation": "Government conservation measures for the wetland include work on wastewater interception, shorelines and the catchment.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 172,
+      "structure_id": 54,
+      "publication_id": 50,
+      "topic": "Drainage layout",
+      "observation": "The excavation account describes urban drains directing wastewater toward the outskirts instead of allowing it to return to wells.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 173,
+      "structure_id": 55,
+      "publication_id": 52,
+      "topic": "Excavated feature",
+      "observation": "The Archaeological Survey of India records a drain with two side walls in its catalogue of excavated features.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 174,
+      "structure_id": 56,
+      "publication_id": 53,
+      "topic": "Excavated feature",
+      "observation": "The Ministry of Culture reports drainage alongside planned settlements and other features identified through Archaeological Survey of India excavations.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 175,
+      "structure_id": 45,
+      "publication_id": 68,
+      "topic": "Drinking water and attribution",
+      "observation": "The national wetland inventory associates the dam with the reign of Paramara Raja Bhoj and identifies the Upper Lake as one of Bhopal’s principal drinking-water sources.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 176,
+      "structure_id": 30,
+      "publication_id": 69,
+      "topic": "Construction and fabric",
+      "observation": "The Dausa district profile reports a five-storey stepwell built in 1732, with animal and bird carvings.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 177,
+      "structure_id": 29,
+      "publication_id": 70,
+      "topic": "Protection",
+      "observation": "The Archaeological Survey of India’s list covers the baori together with the adjoining archaeological remains.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 178,
+      "structure_id": 14,
+      "publication_id": 71,
+      "topic": "Overview",
+      "observation": "ASI identifies this as STR-4 in the Royal Enclosure. Its excavation report records a square plan about 22 m on each side, a depth of 7 m, five landings, dressed basalt blocks, and granite paving at the bottom.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 179,
+      "structure_id": 57,
+      "publication_id": 72,
+      "topic": "Overview",
+      "observation": "The stepped tank of the Vitthala Temple complex has a central Vasantotsava pavilion, wells, and a network of water channels, as documented by UNESCO.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 180,
+      "structure_id": 45,
+      "publication_id": 73,
+      "topic": "Later outlet",
+      "observation": "The District Census Handbook dates the Bhadbhada Dam to 1965 and places it at the south-east corner of Bhojtal, controlling outflow to the Kaliasot River. It is documented as a later outlet-control work. Its physical relationship to the original embankment remains unconfirmed.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 181,
+      "structure_id": 45,
+      "publication_id": 74,
+      "topic": "Outlet gates",
+      "observation": "The lake-management study records the installation of 11 radial gates at Bhadbhada in 1963. This is separate from the 1965 construction date given in the district census handbook. The cited sources do not establish how the two dates relate.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 182,
+      "structure_id": 17,
+      "publication_id": 75,
+      "topic": "Overview",
+      "observation": "Alauddin Khalji’s reservoir supplied Siri. INTACH dates construction to the early 1300s, while other catalogue sources give different years.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 183,
+      "structure_id": 18,
+      "publication_id": 75,
+      "topic": "Restoration chronology",
+      "observation": "INTACH dates Firuz Shah Tughlaq’s restoration of the tank’s water supply to the 1350s. The same account connects his reign to a madrasa beside the tank.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 184,
+      "structure_id": 20,
+      "publication_id": 76,
+      "topic": "Plan identification",
+      "observation": "The Archaeological Survey of India plan labels the large reservoir east of the Castle as East Reservoir.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 185,
+      "structure_id": 21,
+      "publication_id": 76,
+      "topic": "Reservoir labels",
+      "observation": "The plan map marks five southern basins as SR1, SR2, SR3, SR4 and SR5. It shows them as a series south of the Castle.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 186,
+      "structure_id": 22,
+      "publication_id": 76,
+      "topic": "Plan labels",
+      "observation": "C1 is the water chute at the origin of the east–west storm-water drain. C7 identifies the Castle storm-water drain.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 187,
+      "structure_id": 23,
+      "publication_id": 76,
+      "topic": "Precinct identification",
+      "observation": "The plan distinguishes the Bailey from the Castle. B1, B2 and B3 identify the Bailey granary, bead workshop and north gate respectively. The drainage terminus is the reservoir in the western part of the Bailey.",
+      "status": "cited"
+    },
+    {
+      "evidence_id": 188,
+      "structure_id": 56,
+      "publication_id": 77,
+      "topic": "RGR-1 public drain",
+      "observation": "In RGR-1 squares N10–N12, the Period I public drain ran north–south along the mound’s natural slope. Excavators recorded one course of chamfered brick and paving made with fired brick fragments. The passage establishes orientation rather than a confirmed terminal outlet.",
+      "status": "cited"
+    }
+  ],
+  "site_evidence": [
+    {
+      "site_id": 1,
+      "publication_id": 5,
+      "topic": "Urban form",
+      "observation": "The monumental brick remains represent a planned Harappan settlement in the lower Indus."
+    },
+    {
+      "site_id": 2,
+      "publication_id": 2,
+      "topic": "Settlement form",
+      "observation": "The archaeological property preserves fortifications, habitation areas, workshops and a cemetery."
+    },
+    {
+      "site_id": 2,
+      "publication_id": 4,
+      "topic": "Setting",
+      "observation": "The management plan treats water harvesting as integral to the site’s heritage value."
+    },
+    {
+      "site_id": 2,
+      "publication_id": 2,
+      "topic": "Landscape",
+      "observation": "The city occupied Khadir island in the Rann of Kachchh."
+    },
+    {
+      "site_id": 7,
+      "publication_id": 1,
+      "topic": "Setting",
+      "observation": "Patan’s celebrated stepwell stands in the vicinity of the Saraswati River."
+    },
+    {
+      "site_id": 8,
+      "publication_id": 36,
+      "topic": "Waterfront",
+      "observation": "The temple complex is associated with the Pushpavati River."
+    },
+    {
+      "site_id": 8,
+      "publication_id": 36,
+      "topic": "Patronage",
+      "observation": "The complex exemplifies temple building in the Solanki era."
+    },
+    {
+      "site_id": 9,
+      "publication_id": 7,
+      "topic": "Heritage setting",
+      "observation": "The stepwell and Harshat Mata temple adjoin one another in Abhaneri."
+    },
+    {
+      "site_id": 11,
+      "publication_id": 33,
+      "topic": "Historical water supply",
+      "observation": "The reservoir in this precinct was built to meet the water needs of nearby Siri Fort."
+    },
+    {
+      "site_id": 12,
+      "publication_id": 23,
+      "topic": "Regional setting",
+      "observation": "The survey places the village north of Ahmedabad and describes its well in relation to other Gujarati vavs."
+    },
+    {
+      "site_id": 14,
+      "publication_id": 31,
+      "topic": "River setting",
+      "observation": "The river diversion is part of the engineered water landscape of the Kaveri delta."
+    },
+    {
+      "site_id": 15,
+      "publication_id": 6,
+      "topic": "Urban landscape",
+      "observation": "Hampi was the Vijayanagara capital with interrelated urban, royal and sacred spaces."
+    },
+    {
+      "site_id": 15,
+      "publication_id": 6,
+      "topic": "Landscape",
+      "observation": "The designated landscape includes rocky ground and riverside features as well as the historic buildings."
+    },
+    {
+      "site_id": 15,
+      "publication_id": 6,
+      "topic": "Urban infrastructure",
+      "observation": "Surviving infrastructure includes water structures, gateways and defensive works."
+    },
+    {
+      "site_id": 1,
+      "publication_id": 5,
+      "topic": "Overview",
+      "observation": "Mohenjo-daro is an Indus urban site in Sindh. Its raised sector contains major public remains, while the lower town preserves a planned street network and brick-built residential blocks."
+    },
+    {
+      "site_id": 1,
+      "publication_id": 5,
+      "topic": "Water engineering",
+      "observation": "The Great Bath and the area's drainage remains show how public water architecture and the disposal of wastewater were built into the settlement."
+    },
+    {
+      "site_id": 2,
+      "publication_id": 2,
+      "topic": "Overview",
+      "observation": "Dholavira is a fortified Harappan city on Khadir Island in the Rann of Kachchh. Its reservoirs were part of the urban fabric, alongside residential areas, workshops and fortifications."
+    },
+    {
+      "site_id": 2,
+      "publication_id": 3,
+      "topic": "Water engineering",
+      "observation": "Separate eastern and southern reservoirs and runoff channels preserved in the site illustrate water storage and diversion at different points within the settlement."
+    },
+    {
+      "site_id": 3,
+      "publication_id": 48,
+      "topic": "Overview",
+      "observation": "Lothal in Gujarat preserves an upper and lower Harappan settlement beside a former channel. India’s UNESCO tentative-list description interprets its large basin as a tidal dockyard."
+    },
+    {
+      "site_id": 3,
+      "publication_id": 49,
+      "topic": "Water engineering",
+      "observation": "The basin’s purpose remains debated. A 2024 landscape study found evidence of old river connections that support the dock interpretation and reviewed alternatives, including a storage reservoir."
+    },
+    {
+      "site_id": 4,
+      "publication_id": 50,
+      "topic": "Overview",
+      "observation": "Excavations at Harappa in Punjab, Pakistan, document brick-built neighbourhoods, wells and drains. The archaeology records domestic water sources as well as drains that served aggregated areas."
+    },
+    {
+      "site_id": 4,
+      "publication_id": 50,
+      "topic": "Water engineering",
+      "observation": "Excavators reported a well on Mound AB and a drainage system that directed wastewater toward the edge of the settlement, away from sources of well water."
+    },
+    {
+      "site_id": 5,
+      "publication_id": 51,
+      "topic": "Overview",
+      "observation": "Kalibangan in Hanumangarh district, Rajasthan, preserves remains of an Early Harappan settlement. Excavation documentation records drains in both sun-dried and fired brick."
+    },
+    {
+      "site_id": 5,
+      "publication_id": 52,
+      "topic": "Water engineering",
+      "observation": "The excavation catalogue includes a two-sided brick drain. The preserved channel walls let the investigators identify it as drainage infrastructure."
+    },
+    {
+      "site_id": 6,
+      "publication_id": 53,
+      "topic": "Overview",
+      "observation": "Rakhigarhi in Haryana is an Indus settlement with excavated housing, craft areas and burial grounds. The Archaeological Survey of India reports occupation spanning the Early and Mature Harappan periods."
+    },
+    {
+      "site_id": 6,
+      "publication_id": 53,
+      "topic": "Water engineering",
+      "observation": "The Archaeological Survey of India identifies drains among the excavated features of the planned settlement. The cited release gives a general account rather than dimensions for each surviving drain."
+    },
+    {
+      "site_id": 7,
+      "publication_id": 1,
+      "topic": "Overview",
+      "observation": "The Patan site centres on Rani-ki-Vav, an eleventh-century stepwell associated with the Saraswati River. Its construction combines a stepped route to the water with carved architectural and sculptural panels."
+    },
+    {
+      "site_id": 7,
+      "publication_id": 1,
+      "topic": "Water engineering",
+      "observation": "The design incorporates a stepped corridor, pillared pavilions, a tank and a well shaft. The stairs provide access as the water level changes."
+    },
+    {
+      "site_id": 8,
+      "publication_id": 36,
+      "topic": "Overview",
+      "observation": "The Sun Temple precinct at Modhera in Gujarat combines the Surya Kund stepped reservoir with an assembly hall and shrine hall. The temple complex belongs to the Solanki architectural tradition."
+    },
+    {
+      "site_id": 8,
+      "publication_id": 36,
+      "topic": "Water engineering",
+      "observation": "The rectangular kund is reached by geometric steps, with small shrines incorporated into the stepped composition."
+    },
+    {
+      "site_id": 9,
+      "publication_id": 7,
+      "topic": "Overview",
+      "observation": "At Abhaneri in Rajasthan, Chand Baori stands next to the Harshat Mata Temple. The stepwell is a significant example of historic water storage and access in the village."
+    },
+    {
+      "site_id": 9,
+      "publication_id": 7,
+      "topic": "Water engineering",
+      "observation": "Repeated flights on three sides descend to the water. The fourth side has a multistoreyed pavilion, combining sheltered gathering space with the hydraulic structure."
+    },
+    {
+      "site_id": 10,
+      "publication_id": 67,
+      "topic": "Overview",
+      "observation": "The Connaught Place entry covers the Hailey Road precinct in central Delhi, where Agrasen ki Baoli survives near Jantar Mantar. The catalogue uses the modern area name to locate the older well."
+    },
+    {
+      "site_id": 10,
+      "publication_id": 21,
+      "topic": "Water engineering",
+      "observation": "A narrow stepped descent through a masonry enclosure leads to the well. Ministry of Tourism records describe an open-to-sky structure with three visible levels."
+    },
+    {
+      "site_id": 11,
+      "publication_id": 54,
+      "topic": "Overview",
+      "observation": "The Hauz Khas precinct grew around a reservoir built to supply Siri. The historical account records its restoration under Firuz Shah and the construction of a madrasa beside the water."
+    },
+    {
+      "site_id": 11,
+      "publication_id": 33,
+      "topic": "Water engineering",
+      "observation": "The reservoir stored water for the nearby city. Published dates for its original construction differ, so the source records retain their respective attributions."
+    },
+    {
+      "site_id": 12,
+      "publication_id": 22,
+      "topic": "Overview",
+      "observation": "Adalaj village near Gandhinagar is the setting of the five-storey Adalaj stepwell, also called Rudabai Stepwell, associated with the end of the fifteenth century."
+    },
+    {
+      "site_id": 12,
+      "publication_id": 23,
+      "topic": "Water engineering",
+      "observation": "The archaeological account compares the layout with the Dada Harir stepwell at Asarwa and records the well and its galleries as distinct parts of the design."
+    },
+    {
+      "site_id": 13,
+      "publication_id": 24,
+      "topic": "Overview",
+      "observation": "The Asarwa area of Ahmedabad contains historic vavs, including Mata Bhavani Vav. The municipal heritage record places it within the city’s historic stepwell tradition."
+    },
+    {
+      "site_id": 13,
+      "publication_id": 23,
+      "topic": "Water engineering",
+      "observation": "The archaeological survey describes and compares the Bai Harir well at Asarwa with the one at Adalaj, providing evidence for related designs across different settlements."
+    },
+    {
+      "site_id": 14,
+      "publication_id": 31,
+      "topic": "Overview",
+      "observation": "Kallanai is a historic engineered river crossing near Tiruchirappalli. The Grand Anicut diverts Kaveri water into branches serving the lower delta and is traditionally associated with the early Cholas."
+    },
+    {
+      "site_id": 14,
+      "publication_id": 32,
+      "topic": "Water engineering",
+      "observation": "Nineteenth-century records describe interventions involving masonry and sluices and distinguish Cotton’s work from the subsequent 1840s remodelling."
+    },
+    {
+      "site_id": 15,
+      "publication_id": 6,
+      "topic": "Overview",
+      "observation": "Hampi preserves the landscape of the Vijayanagara capital. Its remains include royal, sacred and residential areas, fortified lines and water structures set within the rocky terrain."
+    },
+    {
+      "site_id": 15,
+      "publication_id": 6,
+      "topic": "Water engineering",
+      "observation": "Water features belong to a wider urban landscape rather than a single monument. The catalogue links the royal stepped tank, Queen’s Bath and Basavanna Canal to this site."
+    },
+    {
+      "site_id": 16,
+      "publication_id": 55,
+      "topic": "Overview",
+      "observation": "In eastern Madurai, Mariamman Teppakulam is a large square tank associated with King Thirumalai Nayak. The district administration places it roughly four kilometres east of Meenakshi Temple."
+    },
+    {
+      "site_id": 16,
+      "publication_id": 55,
+      "topic": "Water engineering",
+      "observation": "The tank’s central feature and broad expanse of water provide the setting for Madurai’s float festival. The district account links the annual event with the builder’s birth anniversary."
+    },
+    {
+      "site_id": 17,
+      "publication_id": 56,
+      "topic": "Overview",
+      "observation": "Gangaikonda Cholapuram in Ariyalur district was a capital established by Rajendra I. The district record identifies the city, its Shiva temple and the Chola Gangam lake as part of the same historical setting."
+    },
+    {
+      "site_id": 17,
+      "publication_id": 57,
+      "topic": "Heritage designation",
+      "observation": "The UNESCO property at Gangaikonda Cholapuram covers the Brihadisvara temple complex as part of the Great Living Chola Temples. The nearby lake has a separate catalogue record."
+    },
+    {
+      "site_id": 18,
+      "publication_id": 58,
+      "topic": "Overview",
+      "observation": "Veeranam, near Kattumannarkoil in Cuddalore district, centres on a historic artificial lake. The district attributes its creation to Rajaditya Chola in the tenth century."
+    },
+    {
+      "site_id": 18,
+      "publication_id": 59,
+      "topic": "Water engineering",
+      "observation": "The wetland inventory records the Vadavaru route from the Kollidam system. The reservoir supports irrigation and forms part of the system supplying water to Chennai."
+    },
+    {
+      "site_id": 19,
+      "publication_id": 60,
+      "topic": "Overview",
+      "observation": "Amer near Jaipur is a historic fortified settlement. Panna Meena ka Kund lies below the fort and is recorded in the Rajasthan tourism master plan as a local water-storage stepwell."
+    },
+    {
+      "site_id": 19,
+      "publication_id": 61,
+      "topic": "Water setting",
+      "observation": "Maota Lake lies near the south side of Amer town below the fort. Its island garden is a separate water-landscape feature from Panna Meena ka Kund."
+    },
+    {
+      "site_id": 20,
+      "publication_id": 62,
+      "topic": "Overview",
+      "observation": "Bundi is a historic Rajasthan town with a group of baoris and kunds. Raniji ki Baori and Dabhai Kund are distinct examples of its water-storage architecture."
+    },
+    {
+      "site_id": 20,
+      "publication_id": 62,
+      "topic": "Water engineering",
+      "observation": "Bundi’s stepped works provided access to stored water. The Rajasthan tourism account describes Dabhai Kund as having the form of an inverted pyramid and identifies twin wells at Nagar Sagar."
+    },
+    {
+      "site_id": 21,
+      "publication_id": 12,
+      "topic": "Overview",
+      "observation": "Todaraisingh in Tonk district is the setting of Hadi Rani Kund, a protected historic stepped water structure. The National Monuments Authority describes its location and protected setting."
+    },
+    {
+      "site_id": 21,
+      "publication_id": 12,
+      "topic": "Water engineering",
+      "observation": "The kund is approached through flights of steps built around its water area. Its fabric is evidence of local water management as well as monumental construction."
+    },
+    {
+      "site_id": 22,
+      "publication_id": 13,
+      "topic": "Overview",
+      "observation": "Neemrana in Rajasthan has a large historic baori near the fort precinct. The tourism account describes a deep stepped structure with multiple levels."
+    },
+    {
+      "site_id": 22,
+      "publication_id": 13,
+      "topic": "Water engineering",
+      "observation": "The multi-level descent gave access to water below ground. The structure’s deep, enclosed character accounts for the fort-like appearance described in the tourism record."
+    },
+    {
+      "site_id": 23,
+      "publication_id": 14,
+      "topic": "Overview",
+      "observation": "Bhandarej is a Rajasthan village near Abhaneri. Rajasthan Tourism lists its baori alongside the Bhadrawati Palace as part of the village’s heritage."
+    },
+    {
+      "site_id": 23,
+      "publication_id": 14,
+      "topic": "Water engineering",
+      "observation": "The tourism account describes a descent of around 150 steps at the baori. It does not provide measured plans or a complete construction chronology."
+    },
+    {
+      "site_id": 24,
+      "publication_id": 11,
+      "topic": "Overview",
+      "observation": "Jodhpur’s historic city contains Toorji ka Jhalra, an eighteenth-century stepwell built during the reign of Abhay Singh. It forms part of the water heritage of an arid urban setting."
+    },
+    {
+      "site_id": 24,
+      "publication_id": 11,
+      "topic": "Water engineering",
+      "observation": "The stairs lead down to stored water. The tourism record describes the historic role of the baori in serving the surrounding city."
+    },
+    {
+      "site_id": 25,
+      "publication_id": 20,
+      "topic": "Overview",
+      "observation": "Mehrauli preserves monuments from several periods of Delhi’s history. Its water landscape includes stepwells such as Rajon ki Baoli and Gandhak ki Baoli, alongside historic tanks and water features."
+    },
+    {
+      "site_id": 25,
+      "publication_id": 17,
+      "topic": "Water engineering",
+      "observation": "Rajon ki Baoli is documented as a historic water reservoir and a summer retreat. The stepwell has a masonry descent and sheltered spaces along its sides."
+    },
+    {
+      "site_id": 26,
+      "publication_id": 63,
+      "topic": "Overview",
+      "observation": "The Nizamuddin precinct developed around the shrine of the fourteenth-century Sufi saint Nizamuddin Auliya. It forms part of the wider archaeological setting of Humayun’s Tomb."
+    },
+    {
+      "site_id": 26,
+      "publication_id": 18,
+      "topic": "Water engineering",
+      "observation": "The historic baoli stands by the dargah. Delhi Tourism records a stepped descent and identifies the well as one of Delhi’s older surviving examples."
+    },
+    {
+      "site_id": 27,
+      "publication_id": 63,
+      "topic": "Overview",
+      "observation": "Arab ki Sarai forms part of the Humayun’s Tomb complex. UNESCO describes it as the quarters associated with the craftsmen employed in constructing the tomb."
+    },
+    {
+      "site_id": 27,
+      "publication_id": 15,
+      "topic": "Water engineering",
+      "observation": "The Delhi Tourism inventory records a distinct Arab ki Sarai stepwell in this precinct. It is separate from the water channels that organize the tomb garden."
+    },
+    {
+      "site_id": 28,
+      "publication_id": 64,
+      "topic": "Overview",
+      "observation": "Purana Qila is a walled Delhi precinct associated with Humayun and Sher Shah Suri. The old fort includes a baoli among its surviving features."
+    },
+    {
+      "site_id": 28,
+      "publication_id": 15,
+      "topic": "Water engineering",
+      "observation": "Delhi Tourism locates Purana Qila Baoli within the fort on Mathura Road. The structure’s steps provided access to water below ground."
+    },
+    {
+      "site_id": 29,
+      "publication_id": 19,
+      "topic": "Overview",
+      "observation": "Feroz Shah Kotla is the surviving citadel of Firozabad, established by Feroz Shah Tughlaq in Delhi. It includes a congregational mosque, a pillar and a circular baoli."
+    },
+    {
+      "site_id": 29,
+      "publication_id": 19,
+      "topic": "Water engineering",
+      "observation": "The circular baoli is a distinct element of the complex. Its inward-facing masonry encloses the well, unlike the long rectangular plans of several other Delhi examples."
+    },
+    {
+      "site_id": 30,
+      "publication_id": 65,
+      "topic": "Overview",
+      "observation": "The Red Fort was built as a Mughal palace-fort in Shahjahanabad. Its garden and palace layout used water as an organizing element, including a channel between the private pavilions."
+    },
+    {
+      "site_id": 30,
+      "publication_id": 66,
+      "topic": "Water engineering",
+      "observation": "The archaeological register explicitly lists a baoli among the fort’s protected elements. Khari Baoli is a separate record in the wider Shahjahanabad area."
+    },
+    {
+      "site_id": 31,
+      "publication_id": 25,
+      "topic": "Overview",
+      "observation": "Champaner-Pavagadh in Gujarat preserves an archaeological landscape with hill fortifications, a later capital, sacred sites and water-retaining works."
+    },
+    {
+      "site_id": 31,
+      "publication_id": 25,
+      "topic": "Water engineering",
+      "observation": "UNESCO identifies water-retaining installations as a surviving component of the settlement. Their inclusion with the city’s agricultural and defensive features reflects the landscape scale of water provision."
+    },
+    {
+      "site_id": 32,
+      "publication_id": 28,
+      "topic": "Overview",
+      "observation": "Uparkot is the historic fort precinct of Junagadh. Adi Kadi Vav and Navghan Kuvo are two different water works within the fort, each using a deep descent into rock."
+    },
+    {
+      "site_id": 32,
+      "publication_id": 27,
+      "topic": "Water engineering",
+      "observation": "Gujarat Tourism describes Adi Kadi Vav as hewn into hard rock, with a long narrow flight to the well. It identifies Navghan Kuvo as a separate nearby example."
+    },
+    {
+      "site_id": 33,
+      "publication_id": 46,
+      "topic": "Overview",
+      "observation": "Bhopal’s Bhoj Wetland consists of two adjoining artificial reservoirs, the Upper and Lower Lakes. Bhojtal is the older Upper Lake, formed in the eleventh century by damming the Kolans River."
+    },
+    {
+      "site_id": 33,
+      "publication_id": 29,
+      "topic": "Historical context",
+      "observation": "The Ministry of Tourism attributes the Upper Lake to Raja Bhoj of the Paramara dynasty and identifies Bada Talaab and Bhojtal as names for the same lake."
+    },
+    {
+      "site_id": 33,
+      "publication_id": 47,
+      "topic": "Conservation",
+      "observation": "The Ministry of Environment, Forest and Climate Change documents sewage interception, shoreline protection and catchment treatment among the measures funded to conserve the Bhoj Wetland."
+    },
+    {
+      "site_id": 34,
+      "publication_id": 30,
+      "topic": "Overview",
+      "observation": "Jaisalmer’s Gadsisar Lake sits outside the historic city walls. The Ministry of Tourism describes it as a man-made reservoir that formerly supplied the desert city."
+    },
+    {
+      "site_id": 34,
+      "publication_id": 30,
+      "topic": "Water engineering",
+      "observation": "The tank is attributed to Maharwal Gadsi Singh around 1400 CE in the tourism account. Its principal historic role was storing water for the settlement."
+    },
+    {
+      "site_id": 35,
+      "publication_id": 38,
+      "topic": "Overview",
+      "observation": "Palampet in Telangana contains the Kakatiya Rudreshwara Temple and an adjacent historic irrigation landscape. Ramappa Lake, an artificial reservoir, forms part of that wider setting."
+    },
+    {
+      "site_id": 35,
+      "publication_id": 39,
+      "topic": "Water engineering",
+      "observation": "The heritage impact assessment describes canals carrying water from Ramappa Cheruvu to fields and settlements. The tank and canals are catalogued as related but distinct works."
+    },
+    {
+      "site_id": 36,
+      "publication_id": 41,
+      "topic": "Overview",
+      "observation": "Fatehpur Sikri near Agra preserves the fortified capital established by the Mughal emperor Akbar. Its palaces and religious buildings depended on an engineered water network."
+    },
+    {
+      "site_id": 36,
+      "publication_id": 43,
+      "topic": "Water engineering",
+      "observation": "An archaeological account describes water entering Anup Talao from works near Elephant Gate and flowing out through an overflow connection toward the Diwan-i-Khas area."
+    },
+    {
+      "site_id": 22,
+      "publication_id": 70,
+      "topic": "Heritage designation",
+      "observation": "The Archaeological Survey of India lists the baori and adjacent archaeological remains at Neemrana as a centrally protected monument."
+    },
+    {
+      "site_id": 23,
+      "publication_id": 69,
+      "topic": "Site chronology",
+      "observation": "The Dausa district profile reports that the five-storey Bhandarej Baodi was built in 1732 and records carved animals and birds."
+    },
+    {
+      "site_id": 33,
+      "publication_id": 68,
+      "topic": "Water supply",
+      "observation": "The wetland inventory identifies the Upper Lake as one of Bhopal’s principal sources of drinking water. It dates the distinct Lower Lake to 1794 and associates it with Nawab Chhote Khan."
+    }
+  ]
+}

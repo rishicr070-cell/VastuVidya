@@ -1,0 +1,100 @@
+# Each structure begins with @name|site or #existing-site-id|state|type-id|approximate year (optional)|primary source.
+# Following lines: source|topic|paraphrased observation. A matching source supports the observation only.
+@Eastern Reservoir|#2||4||dhola-plan
+dhola-plan|Location|The eastern reservoir is one of the identified components of the settlement’s hydraulic system.
+dhola|Context|It belongs to the water-management works within the Harappan site at Khadir.
+@Southern Reservoir Series|#2||4||dhola-plan
+dhola-plan|Layout|The nomination dossier identifies a series of reservoirs on the southern side.
+dhola|Context|Reservoirs formed part of the fortified settlement’s water-management strategy.
+@Castle Runoff Collection|#2||8||dhola-plan
+dhola-plan|Catchment|Surface flow from the Castle was collected as part of the hydraulic network.
+dhola-plan|Function|The Castle runoff was harnessed rather than allowed to leave the settlement unchecked.
+@Bailey Underground Drainage|#2||13||dhola-plan
+dhola-plan|Conveyance|Underground channels captured and redirected surface runoff.
+dhola-plan|Outlet|The runoff was directed toward open areas in the southwest of the Bailey.
+@Queen’s Bath|#15||12||hampi
+hampi|Setting|The bath is a secular building among the remains of the Vijayanagara capital.
+hampi|Architecture|UNESCO describes the bath as an example of the incorporation of Indo-Islamic architectural forms at Hampi.
+@Panna Meena ka Kund|Amer|Rajasthan|3||pib
+pib|Identity|The Ministry of Jal Shakti illustrates this site in its overview of Indian stepwells.
+pib|Access|Multiple stair flights lead down to the rectangular water court.
+pib|Setting|A raised architectural frontage looks over the stepped basin.
+@Raniji ki Baori|Bundi|Rajasthan|2|1699|bundi
+bundi|Setting|The structure is one of a substantial group of baoris in Bundi.
+bundi-india|Patron|Rani Nathavati Ji Solanki commissioned the stepwell.
+bundi-india|Depth|The tourism account gives its depth as approximately 46 metres.
+bundi-india|Access|A staircase descends to the water tank.
+bundi-india|Decoration|Carvings and sculptural ornament are prominent features.
+bundi-india|Use|The tank formerly supplied water to local residents.
+@Dabhai Kund|Bundi|Rajasthan|3||dabhai
+dabhai|Type|The kund is a historic stepped water structure in Bundi.
+dabhai|Decoration|The architectural detailing is one of the site's notable characteristics.
+dabhai|Use|The structure served local water needs as well as community gatherings.
+dabhai|Setting|The visitor account groups Dabhai Kund with the nearby Raniji ki Baori.
+@Hadi Rani Kund|Todaraisingh|Rajasthan|3||hadi
+hadi|Alternate name|The protected stepwell is also called Hadi Rani ki Baori.
+hadi|Chronology|The heritage document records a traditional dating to the twelfth or thirteenth century.
+hadi|Attribution|The heritage document describes an attribution to local Rajput rulers.
+hadi|Local memory|Its name is associated with the remembered figure of Hadi Rani.
+hadi|Protection|The National Monuments Authority documents the protected boundary.
+@Neemrana Baori|Neemrana|Rajasthan|2||neemrana
+neemrana|Setting|The subterranean stepwell sits near Neemrana Fort.
+neemrana|Form|The large stepped structure was built below ground level.
+neemrana|Function|It is identified as a traditional water-harvesting structure.
+@Bhandarej Baori|Bhandarej|Rajasthan|2||bhandarej
+bhandarej|Access|Rajasthan Tourism describes a descent of about 150 steps.
+bhandarej|Setting|The baori and Bhadrawati Palace are heritage landmarks in the village.
+@Toorji ka Jhalra|Jodhpur|Rajasthan|2|1745|toorji
+toorji|Chronology|The tourism account dates the stepwell approximately to the 1740s.
+toorji|Political context|It is associated with the reign of Abhay Singh of Marwar.
+toorji|Use|The stepwell supplied water in the desert city.
+toorji|Community|The account describes the stepwell as a place of social gathering as well as a water source.
+@Rajon ki Baoli|Mehrauli|Delhi|2||rajon
+rajon|Alternate name|The structure is also called Rajon ki Bain.
+rajon|Use|The stepwell was used as a reservoir and a retreat during hot weather.
+delhi|Architecture|The Delhi Tourism guide describes a three-storey stepped well.
+delhi|Chronology|The guide associates it with the Lodi period.
+@Gandhak ki Baoli|Mehrauli|Delhi|2|1230|delhijournal
+delhijournal|Attribution|The journal attributes the construction to Iltutmish.
+delhijournal|Name|The name refers to the sulphur associated with its water.
+delhijournal|Material|The journal describes a structure of brick and lime.
+delhijournal|Water source|The account identifies a sulphur spring.
+delhiwalk|Setting|It is a documented stop on the Mehrauli heritage walk.
+@Hauz-i-Shamsi|Mehrauli|Delhi|4||delhiwalk
+delhiwalk|Identity|The Delhi heritage walk documents the Hauz-e-Shamshi water site in Mehrauli.
+delhiwalk|Context|It appears alongside other hydraulic and architectural monuments on the route.
+@Mughal Jharna|Mehrauli|Delhi|8||delhiwalk
+delhiwalk|Identity|The jharna is identified on the heritage walk as a Mughal-period water feature.
+@Nizamuddin Baoli|Nizamuddin|Delhi|2||nizam
+nizam|Survival|Delhi Tourism identifies it as one of the oldest surviving baolis in Delhi.
+delhijournal|Setting|It is adjacent to the dargah of Nizamuddin Auliya.
+delhijournal|Layout|Walls enclose three sides and steps descend on the fourth.
+delhijournal|Attribution|The account associates the well’s construction with Nizamuddin Auliya.
+delhijournal|Alternate name|The journal records the name Chashma Dilkusha.
+@Arab ki Sarai Baoli|Arab ki Sarai|Delhi|2||delhijournal
+delhijournal|Setting|The baoli lies in the sarai near Humayun’s Tomb.
+delhijournal|Layout|The journal describes its plan as L-shaped.
+delhijournal|Conservation|The journal describes revival work after a period when the well was lost from view.
+delhijournal|Use|The account associates the well with the water needs of the sarai occupants.
+@Purana Qila Baoli|Purana Qila|Delhi|2||delhijournal
+delhijournal|Material|The stepped well is described as sandstone.
+delhijournal|Depth|The journal reports a depth of approximately 22 metres.
+delhijournal|Access|The account describes 89 steps with eight landings.
+delhijournal|Detail|Recessed niches line the walls along the descent.
+delhijournal|Use|The well may have provided water to residents of the fort.
+@Feroz Shah Kotla Baoli|Feroz Shah Kotla|Delhi|2||kotla
+kotla|Layout|The well is unusual among Delhi baolis for its circular plan.
+kotla|Hydraulics|The well and tank form a combined structure.
+kotla|Location|The baoli is northwest of the Ashokan pillar.
+delhiwalk|Setting|It survives within the remains of the fourteenth-century fort.
+@Lal Qila Baoli|Red Fort|Delhi|2||delhi
+delhi|Identity|The government inventory records a baoli at Lal Qila.
+delhi|Setting|The inventory lists the monument at Netaji Subhash Road in Chandni Chowk.
+@Mata Bhavani Vav|#13||1||mata
+mata|Identity|Ahmedabad’s heritage catalogue documents the site as a stepwell.
+mata|Regional tradition|The catalogue connects Gujarat’s history of water harvesting with investment in wells, tanks and lakes.
+@Champaner Water Installations|Champaner-Pavagadh|Gujarat|4||champ
+champ|Setting|Water-retaining structures survive within the archaeological park.
+champ|Landscape|The park includes remains of fortifications, palaces and residential precincts alongside water infrastructure.
+champ|Conservation|The water installations are part of a multi-area protected cultural landscape.
+

@@ -1,0 +1,11 @@
+modhera|Sun Temple of Modhera|Incredible India, Ministry of Tourism|https://www.incredibleindia.gov.in/en/gujarat/patan/sun-temple
+modhera-ign|Sun Temple at Modhera|Indira Gandhi National Centre for the Arts|https://ignca.gov.in/sun-temple-at-modhera-gujarat/
+ramappa|Kakatiya Rudreshwara (Ramappa) Temple|UNESCO World Heritage Centre|https://whc.unesco.org/en/list/1570/
+ramappa-hia|Heritage Impact Assessment: Ramappa Temple|UNESCO World Heritage Centre|https://whc.unesco.org/document/223748#page=11
+ramappa-decision|Decision 47 COM 8B.38|UNESCO World Heritage Committee|https://whc.unesco.org/en/decisions/8921/
+fateh|Fatehpur Sikri|Ministry of Culture, Government of India|https://culture.gov.in/fatehpur-sikri
+fateh-wells|Fatehpur Sikri: The Great Step-well|IGNCA archaeological archive|https://ignca.gov.in/Asi_data/19333.pdf#page=142
+fateh-water|Fatehpur Sikri: palace waterworks|IGNCA archaeological archive|https://ignca.gov.in/Asi_data/9546.pdf#page=151
+fateh-birka|Fatehpur Sikri: architecture and public works|IGNCA archaeological archive|https://ignca.gov.in/Asi_data/79132.pdf#page=59
+khari|Shahjahanabad in the seventeenth century|Shahjahanabad Redevelopment Corporation|https://srdc.delhi.gov.in/en/srdc/1600-1700
+

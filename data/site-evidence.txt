@@ -1,0 +1,15 @@
+1|mohenjo|Urban form|The monumental brick remains represent a planned Harappan settlement in the lower Indus.
+2|dhola|Settlement form|The archaeological property preserves fortifications, habitation areas, workshops and a cemetery.
+2|dhola-map|Setting|The management plan treats water harvesting as integral to the site’s heritage value.
+2|dhola|Landscape|The city occupied Khadir island in the Rann of Kachchh.
+7|rani|Setting|Patan’s celebrated stepwell stands in the vicinity of the Saraswati River.
+8|modhera|Waterfront|The temple complex is associated with the Pushpavati River.
+8|modhera|Patronage|The complex exemplifies temple building in the Solanki era.
+9|chand|Heritage setting|The stepwell and Harshat Mata temple adjoin one another in Abhaneri.
+11|hauz|Historical water supply|The reservoir in this precinct was built to meet the water needs of nearby Siri Fort.
+12|asi-west|Regional setting|The survey places the village north of Ahmedabad and describes its well in relation to other Gujarati vavs.
+14|kallanai|River setting|The river diversion is part of the engineered water landscape of the Kaveri delta.
+15|hampi|Urban landscape|Hampi was the Vijayanagara capital with interrelated urban, royal and sacred spaces.
+15|hampi|Landscape|The designated landscape includes rocky ground and riverside features as well as the historic buildings.
+15|hampi|Urban infrastructure|Surviving infrastructure includes water structures, gateways and defensive works.
+

@@ -1,0 +1,25 @@
+bhoj-ramsar|Bhoj Wetland information sheet, site 1206|Ramsar Sites Information Service|https://rsis.ramsar.org/RISapp/files/RISrep/IN1206RIS.pdf#page=1
+bhoj-ministry|Bhoj Wetland conservation and management|Ministry of Environment, Forest and Climate Change|https://www.pib.gov.in/PressReleasePage.aspx?PRID=2041456&lang=2&reg=48
+lothal|Archaeological remains of a Harappa Port-Town, Lothal|India’s UNESCO World Heritage Tentative List submission|https://whc.unesco.org/en/tentativelists/5918/
+lothal-study|Sabarmati and its connection with the Harappan port Lothal and the Nal corridor|Journal of Archaeological Science|https://www.sciencedirect.com/science/article/abs/pii/S0305440324001146
+harappa-excavations|The Indus Valley tradition at Harappa: urban settlement and subsistence|Harappa Archaeological Research Project / Jonathan Mark Kenoyer|https://www.harappa.com/sites/default/files/pdf/Harappa1986-90_04_Kenoyer-UrbanProcess.pdf#page=8
+kalibangan|Excavations at Kalibangan: The Early Harappans|Archaeological Survey of India|https://asi.nic.in/admin/publications/ePublicationReportsDetails/download/40#page=71
+kalibangan-drain|Excavations at Kalibangan: Drain catalogue|Archaeological Survey of India|https://asi.nic.in/admin/publications/ePublicationReportsDetails/download/40#page=109
+rakhigarhi|Archaeological Survey of India excavations at Rakhigarhi|Ministry of Culture, Government of India|https://www.pib.gov.in/PressReleasePage.aspx?PRID=2276489&lang=1&reg=48
+hauz-archive|Monuments of the Delhi Sultans: Hauz-i-Alai|Indira Gandhi National Centre for the Arts archive|https://ignca.gov.in/Asi_data/37526.pdf#page=74
+madurai|Teppakulam|Madurai District, Government of Tamil Nadu|https://madurai.nic.in/tourist-place/teppakulam/
+chola-city|Gangaikonda Cholapuram|Ariyalur District, Government of Tamil Nadu|https://ariyalur.nic.in/tourist-place/gangaikonda-cholapuram/
+chola-temples|Great Living Chola Temples|UNESCO World Heritage Centre|https://whc.unesco.org/en/list/250/
+veeranam|Veeranam Lake|Cuddalore District, Government of Tamil Nadu|https://cuddalore.nic.in/tourist-place/veeranam-lake/
+veeranam-wetlands|Veeranam Lake: Wetlands Brief Documents|Tamil Nadu State Wetland Authority / SACON|https://www.tnswa.org/pdf/141%20Wetlands%20Brief%20Documents%20Final%20Report%20SACON.pdf#page=133
+amer|Nahargarh Eco-Sensitive Zone Tourism Master Plan: Panna Meena ka Kund|Government of Rajasthan|https://www.tourism.rajasthan.gov.in/content/dam/environment/Env/PDF_Files_II/Final%20Report%20Tourism%20Matserplan%20Nahargarh%20ESZ%2003-07-2023.pdf#page=254
+amer-lake|Nahargarh Eco-Sensitive Zone Tourism Master Plan: Maota Lake|Government of Rajasthan|https://www.tourism.rajasthan.gov.in/content/dam/environment/Env/PDF_Files_II/Final%20Report%20Tourism%20Matserplan%20Nahargarh%20ESZ%2003-07-2023.pdf#page=62
+bundi-town|Bundi and its monuments|Rajasthan Tourism|https://www.tourism.rajasthan.gov.in/bundi.html
+humayun|Humayun’s Tomb, Delhi|UNESCO World Heritage Centre|https://whc.unesco.org/en/list/232
+purana|Purana Quila|Delhi Tourism|https://delhitourism.gov.in/tourist_place/purana_quila.html
+red-fort|Red Fort Complex|UNESCO World Heritage Centre|https://whc.unesco.org/en/list/231
+red-fort-asi|Delhi Circle register of centrally protected monuments|Archaeological Survey of India|https://asi.nic.in/admin/whatsnew/download/483#page=2
+hailey|Delhi Tourism city itinerary: Agrasen ki Baoli|Delhi Tourism|https://www.delhitourism.gov.in/itinerary/one_day_itinerary.html
+bhoj-inventory|Bhoj Wetland profile, Ramsar wetlands inventory|Wetlands of India Portal|https://indianwetlands.in/wp-content/uploads/library/1738904598.pdf#page=76
+dausa|Dausa industrial and district profile, Bhandarej Baodi|District Industries Centre, Government of Rajasthan|https://environment.rajasthan.gov.in/content/dam/industries/CI/pdf/2018-19/IPS_DAUSA_2018-19.pdf#page=20
+neemrana-asi|Centrally protected monuments in Rajasthan|Archaeological Survey of India|https://asi.nic.in/pdf/CPM_List.pdf#page=86

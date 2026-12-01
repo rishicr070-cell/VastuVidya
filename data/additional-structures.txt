@@ -1,0 +1,25 @@
+@Adi Kadi Vav|Uparkot, Junagadh|Gujarat|1||adi
+adi|Chronology|The tourism account dates the stepwell to the fifteenth century.
+adi|Fabric|The structure is excavated directly into hard rock.
+adi|Access|The account describes 120 stairs through a narrow cut in the rock.
+adi|Plan|The descent meets a deep shaft.
+adi|Oral tradition|Different legends explain the names Adi and Kadi.
+@Navghan Kuvo|Uparkot, Junagadh|Gujarat|1||junagadh
+junagadh|Chronology|Gujarat Tourism places the stepwell in the early eleventh century or earlier.
+junagadh|Fabric|The well has both built portions and portions cut into soft rock.
+junagadh|Access|A staircase wraps around the well shaft.
+junagadh|Depth|The tourism account gives a depth of roughly 170 feet.
+junagadh|Use|The well is associated with maintaining a water supply during sieges.
+@Bhojtal (Upper Lake)|Bhopal|Madhya Pradesh|4||bhoj
+bhoj|Alternate name|The Upper Lake is also called Bhojtal and Bada Talaab.
+bhoj|Chronology|The tourism description dates the artificial lake to the eleventh century.
+bhoj|Landscape|The Upper and Lower Lakes together form the Bhoj Wetlands.
+@Gadsisar Lake|Jaisalmer|Rajasthan|4|1400|gadisar
+gadisar|Setting|The reservoir lies outside the historic city walls.
+gadisar|Function|It once supplied the arid city’s water.
+gadisar|Chronology|The tourism account dates its construction to about 1400 CE.
+gadisar|Attribution|The account associates the reservoir with Maharwal Gadsi Singh.
+@Grand Anicut (1840s remodelling)|#14||10|1844|cotton
+cotton|Chronology|The archive account places the subsequent remodelling in 1843–45.
+cotton|Engineering context|The remodelling followed difficulties with the sizing of earlier sluices.
+cotton|Function|The works formed part of the development of irrigation in the Cauvery delta.

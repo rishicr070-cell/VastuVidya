@@ -1,0 +1,36 @@
+1|mohenjo|Setting|The brick ruins of Mohenjo-daro are part of a major surviving Indus settlement.
+1|mohenjo|Town planning|The settlement includes a raised area and a lower town with planned streets.
+2|mohenjo|Urban planning|The urban heritage account identifies a developed system for sanitation and drainage.
+3|dhola|Setting|The Harappan settlement lies on Khadir island.
+3|dhola|System|Water reservoirs form a distinct part of the city’s surviving infrastructure.
+3|dhola-plan|Water collection|The nominated property includes a network that harnessed seasonal surface flow.
+3|dhola-map|Conservation|The site management plan documents the significance of the hydraulic remains.
+5|rani|Setting|The monument stands near the Saraswati River in Patan, Gujarat.
+5|rani|Chronology|UNESCO dates its initial construction to the eleventh century CE.
+5|rani|Access|The stair corridor descends through seven levels.
+5|rani|Orientation|The principal axis runs east to west.
+5|rani|Pavilions|Four successive pavilions are integrated into the descent.
+5|rani|Shaft|The well shaft is at the western end of the complex.
+5|rani|Iconography|Religious, mythological and secular subjects appear in the carved panels.
+5|rani|Hydrology|Silting following changes in the river bed ended its original well function.
+5|rani|Conservation|Later structural repairs can be distinguished from historic carvings by their smooth surfaces.
+5|rani|Protection|The property is administered as a nationally protected monument.
+7|chand|Chronology|Rajasthan Tourism places the construction in the ninth century.
+7|chand|Attribution|The tourism account credits Chanda of the Nikumbha dynasty.
+7|chand|Access|Stair flights approach the water on three faces.
+7|chand|Pavilion|A three-storey pavilion occupies the remaining side.
+7|chand|Geometry|The stepwell gets progressively narrower toward the base.
+7|chand|Use|The stepwell conserved water and provided relief during intense heat.
+7|chand|Setting|The Harshat Mata temple adjoins the stepwell.
+8|agrasen|Location|The baoli lies close to Hailey Road in central Delhi.
+8|agrasen|Dimensions|The tourism description gives an approximate length of 60 metres and width of 15 metres.
+8|agrasen|Access|The baoli has a flight of 108 steps.
+8|agrasen|Detail|Arched niches line both sides of its three levels.
+9|adalaj|Alternate name|The monument is also known as Adalaj ni Vav.
+9|adalaj|Use|The monument is associated with serving water and shelter along a travel route.
+9|asi-west|Comparison|The early survey compares the plan with the stepwell of Bai Harir.
+9|asi-west|Decorative detail|The survey identifies a frieze representing the nine grahas near the well.
+10|asi-west|Comparative form|The survey describes Adalaj and Bai Harir as closely related in plan and dimensions.
+14|hampi|Context|The stepped tank belongs to the network of water structures documented at Hampi.
+15|hampi|Context|Hampi’s urban, royal and sacred landscape includes hydraulic remains.
+

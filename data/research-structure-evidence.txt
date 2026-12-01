@@ -1,0 +1,19 @@
+# Structure ID or name | publication key | topic | paraphrased source observation
+4|lothal|Overview|The large basin beside Lothal’s Harappan settlement has channels described as an inlet and an outlet. India’s UNESCO tentative-list submission interprets it as a tidal dockyard.
+4|lothal-study|Interpretation|The 2024 survey of former river channels supports the dockyard interpretation. The study notes that other scholars proposed water storage and that the debate remains open.
+12|veeranam|Overview|Veeranam is a historic artificial lake near Kattumannarkoil. Cuddalore district dates it to the tenth century and credits Rajaditya Chola.
+12|veeranam-wetlands|Water supply|The Vadavaru River links the lake to the Kollidam system. The wetland brief also identifies the lake’s role in Chennai’s water supply.
+13|chola-city|Overview|Chola Gangam is the lake the district history associates with Rajendra I and the establishment of his capital at Gangaikonda Cholapuram.
+16|madurai|Overview|Mariamman Teppakulam is a large square tank in eastern Madurai. The district account attributes it to King Thirumalai Nayak and records its use during the annual float festival.
+16|madurai|Scale and location|The district describes the tank site as covering almost 16 acres and places it about four kilometres east of the Meenakshi Temple.
+18|hauz-archive|Overview|A historical account identifies Firuz Shah as the restorer of the earlier Siri reservoir and records the addition of a madrasa beside the tank.
+Bhojtal (Upper Lake)|bhoj-ramsar|Overview|Bhojtal is Bhopal’s eleventh-century Upper Lake. It was formed by constructing an earth embankment across the Kolans River, and it now forms the Bhoj Wetland with the adjoining Lower Lake.
+Bhojtal (Upper Lake)|bhoj-ramsar|Catchment|The Ramsar information sheet reports a catchment of approximately 361 square kilometres for the Upper Lake.
+Bhojtal (Upper Lake)|bhoj|Patronage|The Ministry of Tourism attributes the lake to Raja Bhoj of the Paramara dynasty. The sources used here identify the century rather than a precise construction year.
+Bhojtal (Upper Lake)|bhoj-ministry|Conservation|Government conservation measures for the wetland include work on wastewater interception, shorelines and the catchment.
+Harappa Urban Drains|harappa-excavations|Drainage layout|The excavation account describes urban drains directing wastewater toward the outskirts instead of allowing it to return to wells.
+Kalibangan Brick Drains|kalibangan-drain|Excavated feature|The Archaeological Survey of India records a drain with two side walls in its catalogue of excavated features.
+Rakhigarhi Settlement Drains|rakhigarhi|Excavated feature|The Ministry of Culture reports drainage alongside planned settlements and other features identified through Archaeological Survey of India excavations.
+Bhojtal (Upper Lake)|bhoj-inventory|Drinking water and attribution|The national wetland inventory associates the dam with the reign of Paramara Raja Bhoj and identifies the Upper Lake as one of Bhopal’s principal drinking-water sources.
+Bhandarej Baori|dausa|Construction and fabric|The Dausa district profile reports a five-storey stepwell built in 1732, with animal and bird carvings.
+Neemrana Baori|neemrana-asi|Protection|The Archaeological Survey of India’s list covers the baori together with the adjoining archaeological remains.
